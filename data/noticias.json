@@ -1,7 +1,21 @@
 {
-  "revisado": "2026-11-28T18:25:25.775Z",
-  "actualizado": "2026-11-28T18:25:25.775Z",
+  "revisado": "2026-11-28T23:58:05.950Z",
+  "actualizado": "2026-11-28T23:58:05.950Z",
   "noticias": [
+    {
+      "titulo": "Capturan en Montería a presunto sicario requerido por concierto para delinquir agravado",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlplU1BmOWlFMjM5UzZSMDdfOHUwTzVsYkc4dURpb2ZtSjdhTzlIeF9TUGJEaXVLN3diRGZobGVsZVlvQ2RBUHNiVWpkS2cxWGFRMjM1N1d2Mk5CVnpweFhjZUVGWGZwY0VaR1JGeGE3b3k5RXNGOFlMQ1dfTzdfRkVJVTIwRDVFVVFsck00eFl0dmhpTWN5dlNWVDZnajRac0JDelg3VmR0WEY1Y09SLTJBVHZMVjE1b0tGbU9mVVBCTGJGekFjMlhKeHVpUQ?oc=5",
+      "fecha": "2026-11-28T23:14:16.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería elige hoy a la reina de las Fiestas del Río entre 26 candidatas, con Jerry Rivera en tarima",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUTNCZEVRTHRoOU1wVm1FT3VLdThtYWw0QV9BaTRVMmlGMFVPZWg3d3o0SFFJR0NVVE9scVRyZEotamV4cGtMOGNaMUh2ZjZSUEVKemtsRjRDZFNjZFJIZTVmMmNjSngtazIxWWFOM21sZUxnMW55M0dVS1d1VVFkenQ1c0p3NjV3a19wRDZGM1A5WmYzVzZYbVlFSXJfODhfV3lhdk1Ua1E2N3Jja0pvZDA3RmVocDFSRm1F?oc=5",
+      "fecha": "2026-11-28T20:53:59.000Z",
+      "auto": true
+    },
     {
       "titulo": "Tren del Caribe busca conectar a Riohacha con Montería y avanza la búsqueda de recursos para sus estudios",
       "medio": "LaVibrante.Com",
@@ -1036,20 +1050,6 @@
       "medio": "Fenalco",
       "enlace": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNdE5YZkhsOU4ycTFlUzJhY054Nl9nQzM2d0ZZbHdQOHZSNE5fa2ZmbWVyVzU3NzFDSE5fOXRhNElKTXdIZ2M0aEFJb1FTc0x2TldHX241ZndscmxxNUtYejdGQnQtU3p3QVV5STlWRTZraTBkUXdMbEF5MmQ4N3hGS0hING9ETWVRcEROWDFoV25USjZsOXhtRldyS0Yya0RlYnp2QU5Ma0MxNVY3RGlRS2diXzV1N3BrbnlIOFNKRnZvckZxb3RVbG4yMVNOWDlFSE9aWC1TZC1KNm1VZm5sWEhKdk9UaHRmMVF6TVVkZzV2TzUtbVZVVnlSemZEVGhrbU9sTk9Ud0pDLTNXUDJIZEZTRnltWkZrT3RZZGYtVQ?oc=5",
       "fecha": "2026-11-18T20:17:02.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Las autoridades en Montería evaluaron los indicadores de seguridad y alistan el plan a implementar para las Fiestas del Río",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPT01Cc2xUMEt2UFFseGZQYzlsY3BKT2dxZF84X3AyVkNuUzc0Rlk3d25jR0F4TU9mandqc0hmbldmbzVhN2gwWExVNXBJWWo4cTZ0N01Ud0Z6M2ZrOEs3QVFDU0VGQ1lLVmZiVndfV181Qld0djY1X2JGX0FYUHROa2U3Nm5RWGNzdUFqeVRrV2NmOFRydmJoNHg3aHZza3AtcEFtcGpTeUkyejItYkdyRkN0XzlSeXMtR0FTVWprcFFtOG54S0FhNzZRbTNJa1BBbVdkaEtWckE0ME5Jd3d6U2hCXy1VUk1LSWxhQzhPa2RXZzdfaTF6eUZqd0ktQQ?oc=5",
-      "fecha": "2026-11-18T18:52:12.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Capturan a hombre señalado de abusar sexualmente de su hijastra de 10 años dentro de una clínica en Montería",
-      "medio": "Análisis Urbano",
-      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVTJqWF9wUURES1FkSWJsVHRpZXQ4U2lxdkR5TEpFcDcteFVlZDJ6cm1meFpWSWk1a3pGVE9sNU5LLXNtWXk4aEhQUF8wREpLcGtnek9LcnZzQ2Z0Q2hyb3p3cTVBWnN4UFRkcGNWdTJfaXhMZ0ttUDFOcFVWbTZWdFZzbmRZTkFlR2g1UWNUSU9reGpzeGtiY0NHZFVySGMyR3o3SDRELWlqOFlRQnlRSzNhaEZKR25waV9HRVZuNGU2d0J0VDAxdG16dUtCMmQyaU9Sb2wxSlJMVFE?oc=5",
-      "fecha": "2026-11-18T17:48:22.000Z",
       "auto": true
     }
   ]
