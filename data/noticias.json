@@ -1,7 +1,28 @@
 {
-  "revisado": "2026-12-04T21:58:32.474Z",
-  "actualizado": "2026-12-04T21:58:32.474Z",
+  "revisado": "2026-12-05T03:35:28.900Z",
+  "actualizado": "2026-12-05T03:35:28.900Z",
   "noticias": [
+    {
+      "titulo": "Montería y Fontur firman convenio por más de $27.211 millones para rehabilitar el Mercado de los Cuatro Patios",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdHM5Q3JpLW9hbUxQX21lRVRKYWVNeEx5Mms4eGhwLUtLcjQ1MXViZFVSWDcyczJRVmRSMVp5RXNiYThBQjZSdDJqVGUyekhrOGJZSGJ1OHFkSy1DV0VqYTNKMFZMTHhZdC1HUkNRdm1rNzBTUVJpcHR4QmtvdDcyR3BMNTR5bTRESkFYU1dSQVc2N3ZLUlpSZVFSRG5PT3VTSFg4eXVvdDd3NUNvX09UOGZUTy1tZ0ZoNmRnX3hsX2gyQTFjVVhJdA?oc=5",
+      "fecha": "2026-12-05T00:16:09.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería triplicó sus reservas turísticas en 2026 y le sacó ventaja a Cartagena, Santa Marta y San Andrés",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTItbmZKckxudGlrQU01M3BXS3VmZmgtbXBYNGszTlJXRHc2SGtRcDg4QlBZNDk3ejBXNUt3Z3pLWklyRWRnOUlHVXdkSHBxcWs1TVJ4eVQ1aGVwc2trdWpOWlBvbU9jUFVEQmVsRXRuUGNzS2V3UmhHRXhvSmJZdlByZ3lHZkVvXy13X1VFb0dGUUQ0MTZTbnNIbGxkc0xoVUc4ZDVFZDVnTVljWVJ0d0YwLVluek5VekZFWDNmN0hDdw?oc=5",
+      "fecha": "2026-12-04T23:12:08.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Fontur y la Alcaldía de Montería invertirán $27.211 millones en el Mercado de los Cuatro Patios",
+      "medio": "LaVibrante.Com",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWVvcmVDNjlhTmdnOERCUXJKaFg5bVdvWG9GaWEwNEdMSFU5cW9hRWVQWnJZTDFDcVd5bjJFNHlMZVNmOTlWZzVtMmpGY2tDcDVXek1MZV84dnVETjFtWkI3cEdzSHFCcGZIbjBESUNqMGdCdUpCN0JQWlBiZVlid0VLZFV3OHdPQjByODhwa3ZtdkN5T2RJR2I1ME9ESUxSTkpEWFlXM1FuUU43dzdIRHR3T0xtNWdvVWc?oc=5",
+      "fecha": "2026-12-04T23:07:28.000Z",
+      "auto": true
+    },
     {
       "titulo": "¡MONTERÍA SE VISTE DE NAVIDAD! Este lunes se encenderán las luces a orillas del río Sinú",
       "medio": "Chica Noticias",
@@ -1029,27 +1050,6 @@
       "medio": "Policía Nacional de Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNejhTUmF0RWFTNzhoZGtqcVlKRDMwMDBRa3AzS25EZ2YwQVNOSmtneWdtcGw4c2hCRmt5TmpxbHdKZHVaajBXcEF2Y1pxbWpoOFJUdk14RktuV3hVQS0ybExOR1ZIaW9Ya0p5NFRNNzFpbDFwamVoVmdsNnl2OGN5Z20wWFZsQ1ViTVZaM2I3RVBheHJscFE?oc=5",
       "fecha": "2026-11-23T11:52:51.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "No cesa la búsqueda de Leonardo Echeverry tras accidente fluvial en el río Sinú",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sX1lqM3hHYmlQelRpcE9mVWRnRnRHOWdmb2hBTV9XSzlpYjg1QkJPeVYtWEthaExVem5xR2pYa181OGVVVDEzdUhXS2d6MlRCQUR1VlNzNGFJRnRMZTl3d2xtbVNiZTdFeUV0dA?oc=5",
-      "fecha": "2026-11-23T11:42:18.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcalde Hugo Kerguelén presentó la implementación del SETP de Montería y la hoja de ruta para renovar la flota de buses",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQODVVdDYtVHFsSjNvaXhCaVNlaGFXYnp5UHhiZmNyUDJreHVUQXk5ODZVejhYNnF4LTNySk1mSkk1UmF1SDM0dnIyOGJDYm9sRnktTXVCaEdCWVlMZTBreDBmelZwZld5ZEVEbGYxWmNGclJFTzJJb0JzbmV5YTVob0RXTkVxQlZFUXk4ZUVlMGNHb1V2TVZrWV8wSkdOOWN0N19TV215YjNmTnlIQ2JvTFBDaGhUSkZScjFPdFBZUkpVcVM3MzRTV2lhNnF0RWNZSUhCSTI2bHVLSlJUN1NabEdieWh3N01ETDA0LWdmV1dqdE92RFZDNGZybw?oc=5",
-      "fecha": "2026-11-23T05:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Programa “Todos a la U” de la Alcaldía de Montería tiene a 1.826 estudiantes becados estudiando la carrera de sus sueños",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWnRVaVY4Nk5oVml2a2ppUTJXLXFDekEyM2pOOVNFRUN2b0J5elBVTjFFaU9Uc0RvM0lJcmx2RnFPMkZFb2NFR2dMUjVWMDkteFBuNmEybURvaUp5NDI5RXI3Y21iV2poU2V1eDJ5Zk1HejF6SEtpRFU1VjlHRzBPR0Z6eUFTUUJhNHZmQTVDWGNvcTdnSmRtTjhKcXBkNnJSMGsyQnQ5VDU1TmFRNDRDbm1jVmJwUFV0UEFjN0lDOXB0YndUWV9jSl82UzVfbFBfYjVSR0lONHlkZlFPUlZUMkFaM3BzbHhTUzY0M0JJSUt4eV8xVVdTcw?oc=5",
-      "fecha": "2026-11-23T05:00:00.000Z",
       "auto": true
     }
   ]
