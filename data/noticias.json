@@ -1,7 +1,21 @@
 {
-  "revisado": "2026-12-05T20:53:24.859Z",
-  "actualizado": "2026-12-05T20:53:24.859Z",
+  "revisado": "2026-12-06T02:15:58.142Z",
+  "actualizado": "2026-12-06T02:15:58.142Z",
   "noticias": [
+    {
+      "titulo": "Megacolegio Los Colores estrena vivero que producirá hasta 15.000 plántulas al año para dar sombra en Montería",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTnJTUTdvXzcwRnhDd096MGYxelBiRGViR3ZKenNTd1FMZ0FsM0EyVmcwTDlaQm0yY1ZEcng4VHhGUGlWNGtuZzdfVy02Y1BsWHViMUt5MExha3E2M1dEaS11VWppMk9FTnBZUS1IR0hoMVhsSjUxM2FfYnJkTVM5Mm5VZ091X1YwNXZGdng4TE9KMGYyVTk0VDVGbm5wRzBsWWZYMy1GX2VBOFNVX3RLZm1CNmp3NTNVS05SRXlOLWZzeDNNUDBwUkx3?oc=5",
+      "fecha": "2026-12-05T21:48:09.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "En Montería entregaron viveros bioclimáticos para impulsar la siembra de 90 mil árboles",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaDVDMXUwTXNqbnMwT2dodlhJWUtZYkZQX1RZal9VdXVKYzAwODlkQ05IUU5fRERyUVJLMVF1SmxMWXZVVzBHaFZDTlVHRlUwMFdWTkszNVpPOFRlY0lUTHJNUWlLWS1CZVMxeUtaWVBaaFJTaFdNRndOVGxTQU04cERRR1oxalhQSVY0anozOFJyMjlaY05leTlDUjZiTkRLczFCQzN4T1JnMEtQOFY1ZWR1U21wT3JRSnh6NE5BZGk2ZHg0dW1fS0FQWDBaUQ?oc=5",
+      "fecha": "2026-12-05T21:12:17.000Z",
+      "auto": true
+    },
     {
       "titulo": "Montería tendrá tres viveros bioclimáticos para impulsar la siembra de 90.000 árboles",
       "medio": "Chica Noticias",
@@ -1036,20 +1050,6 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fZlZQMmdINFdnOEFwZDR1dGFKVnNOcnBYcEtpZEwyOFV3X3ctQUN5N19FX0M3Zk5GSVZZbGx3clZzUUNWNHVEM2RwamZCU2tFTHBSVjNiX3ktc1c3djNBVk1HbG9TRXBNRFBndmdDR01aUQ?oc=5",
       "fecha": "2026-11-23T19:19:23.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Fiscalía investiga a exalcaldesa de Lorica por presuntas irregularidades en contratación en Córdoba",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUG1nd3VERzBUSzV0MEFfaWc3QjRHeloxcjU1UTJXdnJnbFFQSi1BWkN5aGVXME5Xd2ozVENJMkVXZS1WNG9mNHZGbDcwQVBqczJoRzJ3N19XN1BGV2xWVFRwVldrOEUtR29vVEY4ZmtZeFhWc1ltQlE5c1NnV0JIQ3hlVVBLU3dNYXo2Ymc2cjFtWHFSUy12TDllRGxkeXZPZ3ktX2hXS1ZZeVgxQTR6c2k0RkN1QldwN2VoQTdVWTlRQkNYODItdGRlRGw1bk3SAeMBQVVfeXFMTTF0X1ZJN3FtQlFHMnl5MVFndXBadDB6OF9zbTgyTlZHOUJNSWVzU2xsd1llbElrei1BU3M5a3d1MFNNUFllb21PeXphdFd2NzBxckxETC02S25kRFhRc09GMHM4QVlSZWJMYndveGxWTElEVUFneU1YX2JFN0pUdlc5Q1NoNTl2V0JxWTR1OEFUdXZSTjR0S09PRjJvTzB3X3dFSTZndG15Y1hqUDZEbXQxMk5wTHMwWDBQWDZtejNRVkt3RkZEVy1nMmZWeGhqZmo4dk1scnJLal8yTkJhWHJ4blE?oc=5",
-      "fecha": "2026-11-23T19:00:15.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Hallaron sin vida a Leonardo Echeverry, joven desaparecido en el río Sinú tras volcamiento de lancha",
-      "medio": "río noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnFrTGxxRFZvbk5ocklIZzBycndXeWE2TS1JR2xzNlFOZi1ldkZyTHpWSTNMN2VVUE5QVkdtcDBiSGw3WUdqdWlaWDZXZUZSUGpvdUtfVnc0UzE4MVVod0VEQUY4Mm1iNmVWSkxnY21kTDFsZkNybTRsLU5QREtyY183RzlQeGRPSlJDbWc2bXU3WEZrNFBfREk1cDk2NHFYb0N2MUxSWnVPSU9ha1k3VlVlR1F2eHQwZm02VkZtZzXSAaIDQVVfeXFMTm9XTUxPNF81NjFWVGV5dVhqLU5GX2dCUGVoUXFPcnFhZHNDVzlDZlRjTzVqU2k5VWJxaWN3V0dSb3Rfd3E1SzF2bjJUR2hMZGFKdVpmTVhQTFByOWZxTGtjUWwyTnZGbHJidE4xS2Q0bzJJWVV4cE4tSUljSUc0VDgzNUJfdzRKZUphMkIzT3ItdFBKMHBHXzNLbDhxMEVRc2dqTTRlWDRJN0lGbnIyOXMyZWEwYUJ1OUl5bURQY1pmZGxtRFBQc2FsZjE3QXlaQ1dMSnJDdWxnTzA2MWREenpaZmhkeXFsUnJPQ1dPcl9CU09iOTU4TjMtWV9nZjQzNkh0eklWcGFFeWcwcmY2aFgzTk1ycS1xZ2Ixd21qSFViSm92STBDYWF4cDB6WE1hWC1XMkZPVjZoQU9iNlFnaVlUUE5hb1VJYVJHXzJMZjVLdGhTT3RZNTFKT0JMOWVYTUI4ZHdneXhHbjJBbzdneDFCcl9yclR6TXlNc0xWT3BoOXZXU3JSZWllR0tnXzZOSFNVd0UzNHFVSk0yWGhVWmdEdw?oc=5",
-      "fecha": "2026-11-23T18:38:03.000Z",
       "auto": true
     }
   ]
