@@ -1,7 +1,77 @@
 {
-  "revisado": "2026-12-07T10:29:29.134Z",
-  "actualizado": "2026-12-07T10:29:29.134Z",
+  "revisado": "2026-12-08T00:00:05.751Z",
+  "actualizado": "2026-12-08T00:00:05.751Z",
   "noticias": [
+    {
+      "titulo": "Kerguelén despidió a los 91 mejores estudiantes de Montería, que conocerán España e Italia",
+      "medio": "río noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHlDT1JEbzFCX3A0Nll1SmM4Y1RjS25DdHd1V1dGaUJMcEtqNXcxT2E5VVVRd3NGYWUwUlYxaV93b1NsNlh2eDhXWFpVdnNGNy15ZVlrUE0wSzYxRXdDdjlkRGJQS0lacUJtY011UldQV2wya29zNWxZZ0RlbWFBRndOWjdyaTBjV0pBVE5kNjhGdzgySHp3dGk4Tm01eVhKb0k1V2lHZ3kxZkd4YmFvUHFLM2V6amdu0gG4AUFVX3lxTE1IeUNPUkRvMUJfcDQ2WXVKYzhjVGNLbkN0d3VXV0ZpQkxwS2o1dzFPYTlVVVF3c0ZhZTBSVjFpX3dvU2w2WHZ4OFdYWlV2c0Y3LXllWWtQTTBLNjFFd0N2OWREYlBLSVpxQm1jTXVSV1BXbDJrb3M1bFlnRGVtYUFGd05aN3JpMGNXSkFUTmQ2OEZ3ODJIend0aThObTV5WEpvSTVXaUdneTFmR3hiYW9QcUszZXpqZ24?oc=5",
+      "fecha": "2026-12-07T21:02:56.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡De Montería para Europa! 91 estudiantes viajaron a España e Italia por su excelencia académica",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Rd29tN3dQbElTS0dGQXNyNWtTcmUwODA5bVlmRVJrOGQ5UllLN29RWmdvN055SExHOVptWDFBQ0JDVkNfbVFvUFIxRURwMXdFbW5zV0VodjBvbHlUczJqMlVfNDlKUUJjUGU2cEN6Q0d5aGg3SFpoMg?oc=5",
+      "fecha": "2026-12-07T20:47:41.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Businú arranca este viernes en Montería y estará cinco meses en pruebas",
+      "medio": "larazon.co",
+      "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmoyNklFc0o5Si15N01mMXpyYXJuSzJ4MXJCeXFKVFJtdHZXYk1mTGhYQUxUVWlGMFNtRVBTM0VNWFc3NTVzZDlReFJJaEMtUXE2T2t3el8ydkZSczZSVmRvWFpvNG9Tc21nWlA3dlFvMUNhNUlWMGVYY2dwcGF6OVJYdzlPRVdjWXl3ajM1cWxrbFVoWGc?oc=5",
+      "fecha": "2026-12-07T19:42:55.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Caso de intolerancia dejó un hombre herido y otro capturado en Los Córdobas",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rRE9CREExcjRNemZ3eThOUzZmeGdWREduMFExOV93cXJOSXRUSFllekxhYVljOHFFLWUxUEVVLW03M2dJYzdvNmlpd3Z6OWt5QXFWVGZhSkJWMlJKUkJmRlh1ZzRBa2pO?oc=5",
+      "fecha": "2026-12-07T16:42:25.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alcalde de Moñitos es reconocido como Mejor Alcalde 2026 en los Premios Liderazgo del Sinú",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFdTTVZYOC01T1FFclJ0UlA4RzVaOHZGenVrMmRfaU1lTHBuQU5BcUFkcnphQmhJU0dHbk5zelNqWGpfS3N5dWNYVE1LMzJHWC1iTEN5VE5SY3BIeE1DRUtSRXhaZ1RwNTU2MnFfLVQxNlZvclZ1XzVRVEszdFlvckNnUjBSelFlcDdUbnNxelBxdk5fMHBMRkpoQ0QyVU5vdjE2cm03ODdwUlBCZnBXTE1DdW84WGpaLUE0NmtXampkdTZJaGNlSVhfOGU?oc=5",
+      "fecha": "2026-12-07T15:56:12.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Tragedia en la vía Tierralta-Montería: dos motociclistas fallecieron y otro resultó herido",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrY0c4Z2N0d1U2bVl3QldLSFlaZFRDUG5IdEdfVHNQOVpYVklzZjdIWjgycGVTNUFBb1FLaDRuUmdlVkVVOHE3QmZqTlNpX1FVSDNQeFZrcnlfemFQZ0RITkNvX3FobUNxbHBZaUZEVE5DQXc2SXJxTExB?oc=5",
+      "fecha": "2026-12-07T15:44:14.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Que el Sinú brille mejor sin pólvora”: Montería busca una Navidad sin lesionados y advierte multas de $933 mil",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QVWlTWng3aWg5LVpaYkhzaU0ySmdOQ2ZGQmpabkZyekxna3RQQkt3S1RTRnFQUmJ1bVJELVd2b2JQMDFXVFJPbWVWaFZEcXpIUEhLVmtxUFRBdHd5TXBiR25PTktxcW1pOGdvck00d1lJdml3ZmNxVWhpQQ?oc=5",
+      "fecha": "2026-12-07T15:35:10.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Procuraduría alerta por falta de servicio de bomberos en Ayapel, Córdoba",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTUdQbG1iUWZINVp3Y3FKeHNuWHFWSFQ5Ym5iRm52dXdsZGdMcUxkT2gzQURVcWRVeW5uYU9WSS1NVklnNnJvanpFdkxJOXJJOEprZ3ExZzdadTk1dUJtRnNRMzNYSFgzSl9aYm1Ub2RveEdfcnAwQ1FmZUszanl0aWtmTXdjQndHUU5pS2xPSE5mS3BxaVNJcUJtdW15QzNaYlp6RjZSc3dvQdIBvgFBVV95cUxORm9JLW8xWDA5UGN6bE40YlV4Q0g0T1FkQzdSR05Cc0h3ZXZMOWx1dG5Ya1ZNaHR5eXJRUnktMzZhako3R0k3czZHNkkzX1VoQVZKRTJwNHhDQVFzOXZycFpMUk1jejBwdEwzVXZfUGxrYnFpbExOd1pkWTlIcWptMUpZVV9MejNyNm5GV2pzLS1ISVZTTHM0UGMzMnFTRkxjYS02anJBN3VaZjdjTTdVSjNoR09ITG53T0ltbFBR?oc=5",
+      "fecha": "2026-12-07T14:52:55.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Técnico de Jaguares de Córdoba, Julio Méndez, en UCI tras grave accidente de tránsito en Montería",
+      "medio": "Minuto30",
+      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbjdXNEw2Tm45R0xPcWtPN21zZGFBcWtkc2RiSHRyRVF4OHpQQzVkYk03YlNyUVZhQnJtTFNtUERnanNjWGhGcWxoTlJKbFBXcEtFYzJIVmdkUlN1NzI5R2gyLXNZM3BfT0FsQXVqM1ZmV0hTSGtjYXIzX01jTHptVWxIck9pSURvaVZOSG1JRTlxRHlSb2toSVVBckJWdXFLMlplTUpWNkFEZmYwbHFDY1hubF9nU1M1Z1U2c1p3ZW9hbHNEeEpQUg?oc=5",
+      "fecha": "2026-12-07T11:40:21.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alcalde Hugo Kerguelén y Gestora Social Diana Sierra despidieron a los 91 mejores estudiantes de Montería que hoy viajan a Madrid y Roma; el mandatario se unirá a ellos en el Viejo Continente",
+      "medio": "Alcaldía de Montería",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQN3ZRWXFfbFZzaVRES3A0R2FZR3l5WTEtV2k3bHhBQVRfNDVZRmVRY2tETTJfSWR2NmR0NXZWRmw1dndOUGR1Y3RTanRTSjlsbk9JQlVROVZrMnJ4OW9Leng0cGU1SXlRX2pCWTV6QmxNN3l4UDdjbjJqZl9mNVBqaXlDcGg3R3NBTndseEdPeFVUcVA0N0syNVFSdTAwdnhTeEd0dWxEdUNMQ0xrWVk2bGU0NVJhWElJUzI3UDFmVXBpX05qWEp0Y0J2LXhOQmYxY2pCcFJRdXFfdVJyRFdfRjFxeFFEd1pLVWhRWXNDR0dpWHduOTIxeWtlZFlYZUtHZE9kS1Vua0ctOVA1V0NTR2lSaXpKS25UZzZFcGFCUkFVOHU0bmFWbkh4VzlOVXIyTDQ3cmNjWEE2WHNxUDdvM29Ec19IMUVLTERsTnhNbGItdjB4d3hfQzdn?oc=5",
+      "fecha": "2026-12-07T05:00:00.000Z",
+      "auto": true
+    },
     {
       "titulo": "En Montería le extienden el horario de funcionamiento a los bares y discotecas en esta Navidad",
       "medio": "ELHERALDO.CO",
@@ -105,6 +175,13 @@
       "medio": "Canal Sur",
       "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQXNPVk1JOXNaMTNidlEyN3U2M25SRlN6dTNGY0lBdnpPdE9WT2p4SWRqZm5JVkRZc2FIMjI2YkQ1c1dvUnMwYnlFRkY5ZjJGOGk2RGVIN19oVDd0TVZUclpkbzllNFVJQU1LWVRuN2toOFd5eG9maGNBcklLcWZKVDE1aG5XQ3QwYS0yNmtLNFMwamFVVTlnekpqaDZWUQ?oc=5",
       "fecha": "2026-12-05T07:04:39.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Salario mínimo 2027: Mujeres rurales de Córdoba fueron escuchadas",
+      "medio": "El Meridiano",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT3ZvVk5xZ2p2NTE4SlNBNFlvdTVENEc4Sldyd2M5cWdCejlZV3FxTHBNMW8tVkdYTnI2QXdxQUtKOHE4RVdCMkNKQW9CRm5sbHktUnU4MDkyUmdEcGRjbThKMTJiTGpoZHNiVlFYeTJRMTRuTnRrVXAtcFp1OWNtSGFYVGIyMXhabVNlcG1rbzRTb0o1RFhjcUtjTHJMUUZ6SVVZUnJFNFR6OHptQ18yRA?oc=5",
+      "fecha": "2026-12-05T05:42:25.000Z",
       "auto": true
     },
     {
@@ -973,83 +1050,6 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BMEpSS1BpMlBMMEV4SDFhU1FnZDAyckNGNjkya2ZvMzBibXYyX21vcGw4dm9NbFZBNHByeUhUTDJsMnZ1cnFxR1hrbm9JcEdvYVNOdm91SUFCZnBlV3FpNA?oc=5",
       "fecha": "2026-11-24T14:29:16.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Por obras de recuperación vial en Montería la calle 41 tendrá cierre en el sentido oriente–occidente entre las carreras 15C y 14C",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeFV5eDdkWGJHaWExLUNWNzIyajRzTHFaenRQdXJxY3JTdjlsRndVM3hpdHB6blBQN2lGU0d3aHo0bEl0Tm40MlA4VnctUGNyUVZnVDdpaUMwT3ljVEw4RFNuUHpFM01pRTliX2FsTExUeWZFam9FS3hfWFpBNGdIaEZPaFBIZlFUZ0l0RnJGaDNWeDlCMUJKOWFRU3hVbi1fNUNZRVJSRTVqVWJrQzZtcVFFZnUzQ1VCVU5vaUpoSTZaazVnV1VYeEdDTVBBanYtZEx0enIxSEJ3aUFnRS1ZTUF2UFhTaDlHTF9zTklJWjZtbUVRUllTdjIwVTZYTkxkZF9GYg?oc=5",
-      "fecha": "2026-11-24T11:22:18.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "“No podemos permitir que el miedo se tome nuestro día a día”: gobernador de Córdoba sobre el Meta",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZExlSDRNRVJFYjNqMmpNNk1hX3MxTkphaGc5MXlia1lYQUp4VUs3bk1jN2FfT1BPMmJvYk04QlJoV3ROVWwzV2w4LTgtNmVTSG0zWWFVSFUtbUJ6RkxTNjluTTdWSHI4WGxJR081SzdDOTNzeVc1SzRUMjYwQ2NBd1lEY2ItRDBqSUNTZmxJR1RxNlV0dG5NWDlqT0xaVnc0OFY1Z1V5Qlg5TWktVWdHU0RwY1F0OFVxdHhTM3hkcS0zR2prT2pyWdIB3AFBVV95cUxQbEc2Z2hEZHRvVTMtblk2azYyZUhISWhRN2dSVVBfZnFtOFpWSUs1ZGlNRG8ybW9NQ29MY2JBN29Xa01YUkhnM0JmREpTdDZ5M1gxazAxbzFTRmxLQTJiVGZSaUtLVHVjN0VkRU91aWt1dDFpRXA1NGg0TzJhRW9Sb3lKZmJoNUljQmF4TVNFMG55NXlrYTY1Tk0ybjNKYmllOGlNYk5BWnZHRkFGOHBqMWNMM2I0TjZOTUttSlJvVm56MHJsSzVlSi1vaUEySEdITHhCNHMtcy1EN3N2?oc=5",
-      "fecha": "2026-11-24T11:19:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcaldía de Montería anuncia nuevas medidas para controlar la navegación en el Sinú",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRHFpWDV3OUVKdUwwZmJSOEdLRHpjcC12cExzdlIwVGRqRHhrZWItOVlsclluRFFLdXYzWGtzcjR5U19DVm1nMWlvb3ZfVzUzdm5QTzZKTTY5RDVmUTVaS1pBYllLNEFQNThEbmVuSjlZMFpQcWUyOXBzZVlZTWxBOWlRQkxNMENBYnM1Z0lua1BzcUZuX0d4anNXZXBfb1dKdUkybFhB?oc=5",
-      "fecha": "2026-11-24T01:41:27.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "“Autoridades estarán pendientes de lo que pase en el río Sinú después de las 6:00 p. m.”: Kerguelén",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IcTc0dEkxaXRzam5yQVJZOGFna3dXSEJzcUNYbllXRjd3MC14WndDbTlCVGZjck1uTzZmcXROcnl4RnpWM3dwaTZzbjF0MmdMSHZPX1FkcTFiRjJNZUpaU2ZmcDU?oc=5",
-      "fecha": "2026-11-24T01:10:47.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Nueva ruta de SATENA conectará el aeropuerto Olaya Herrera con Montería",
-      "medio": "Aviacionline",
-      "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOTnVjZUZLbkNTMWZhNU1ET19Mc3kzc1k0d3ZYY09Ba0Nqc2FuTWd5ZlFUZWNMTEtZTEtHTVI4Z293SlJTc1BVd05BZmRsYlJTS2pBNlVUSGRQQ29UNUVPdjJGTmg2MkRsMERXOXYtUjdlQVJuSVVhOXRfQkczdnJsQmdLTlJfX2t1YWZaTExCY2NFTDlXYkFzWkNvRU41c1lEaTk2OEZPbjRhSFdjanZCNU9OQmRtY1FiemRuWUJUdXNfVDV2TmNGWVY4V1E2U192V2ZYQ0FWSjY5dG5hdklQR0ZIQjlTTGFpcjNvZDJERzhhU0gxb2N5MklLVHFaNUlFbWVDTDVzcDg3NlRDdl9RTzVoZlBieGc?oc=5",
-      "fecha": "2026-11-24T00:56:19.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "New SATENA route to link the Olaya Herrera airport in Medellín with Montería",
-      "medio": "Aviacionline",
-      "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdHJESk1DUm5Kb0M5TzMzd191Y3hWaWtVQ0RScU5LNjBuTzdVbVFFVnV5UXNTWldBN01BeFFnRFlKR2F0d0pGQmhmSDVsYkt4WHhiYlNlZkNSRlcwS2hKaGl0OW5LNldLcWZRQU0zd24tSi1VOXB4eWVfVWRLQ0l3RVUySUJIWk9iakFqdjFWSTNsVktkR2JJRWotVnJScnl3YURTdGpwajZkdk1LWmVhRXg1eWoyVms3LWN4X0pmeUh6WEJISXZWeFJWclNTYjliNnBCbDBnd2tCcU9QdTVnaFptbXBPcEFtSk9LUldUNlh6SWhvSUxXYnh2THJFaWVfcl8xNWRYNmt1ZkdUVEJQMkRjY3pyUDRicGtmdGdrc0o1Zw?oc=5",
-      "fecha": "2026-11-24T00:54:38.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Royal Enfield fortalece su presencia en el Caribe con concesionario en Montería",
-      "medio": "Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObndXRzN6WnlHOUNRSlI5NTR1NlJZam9RR003dTFkY21pRGdESmpEWWN0Znk4LTMycmFWQ1ByRlVyZDdNMGkyanEzZUNNVzFtejVTVDZBVjB1djBwanRFbms0bEVjR3NTQ3lRLWhwd29iMnRsX19jb2VMdXFuNWZNUGxhbS1od2oxakJWVFZFNXgtYXhtdVB6M2NqT00xM3RTbDlHdXJVTVliOWkzN0lqajBBRDNSN2dwNTE3aks1WTFIN3M?oc=5",
-      "fecha": "2026-11-24T00:31:26.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Businú zarpa en fase piloto el 10 de diciembre con viajes gratis de sur a norte por el río Sinú",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSVhHdU1qdTd0T0ZnMS15MGVpNnlSM21YY05UdEMxazlScTY0bll2MktCeElUb180eDBqMVd4U2NJSm9RUXE4b0RwV3BaWTZ1RG9sTUdsTXpwQVJoMjlzWVFaUC1lUXNTbDlxNW91R0gtRGphOEJTODJJY1p0dlcyOC02OFU3Tk1icnRmc1AycWNWdkdneDJVdnMyeS0tcEtOZ2hjYncwOXZwSURPWmF4bmN4SmRfZw?oc=5",
-      "fecha": "2026-11-24T00:29:32.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería renovará sus buses en dos etapas: más de 30 vehículos Euro 6 en septiembre y luego la flota completa",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWZQWmtlX3hOajA5TGJoTkpWX3lTUk9oekI4ZDV1ZnR3WnVSVVFyeXBpb2lDSEFDLUEwcG1MZDNmYnBjY3h3aEFYWGtfSGhyZEpWVnZNZVJqRnpjQTZiUklVeTdjcDhhWU1QaWV4eG1acGg1WkI5RXVNUFVoS1VwNjA0ZGRMbGlzR3dQZHRJRW1ULThqZzN6R01EYnB2bi15ODVpTnNhakRnSFVFU3RnTVE5Z09DZUM3OEQ3bWR4eVl6YzhWWDRZ?oc=5",
-      "fecha": "2026-11-23T23:44:19.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería estrenará su SETP en enero de 2027: la flota renovada llegaría en septiembre",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWllMa2lKU01Md1B2bTZHWXpUZFIzeUp6Q05FU0hQMlZkSUFENmFVc0VQSTlMODZrdnRlMkpRZ29SdmJrMm5waUM1dWZ1QXBwZmp5NXFwN1NJZTNCczRnUzNPWm1STlRMWG1zWFFPcmpBWk5HbThuV1g4dDBUOWNLVFVBemozVjJuUFBDRjZhTF9GVEFUMzluSG1waXNNeHEzS2VRNlVfcw?oc=5",
-      "fecha": "2026-11-23T23:37:18.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Tres personas resultaron afectadas en accidente vial entre San Carlos y Montería",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBT2Q1cFRSRjdXY3AyU0pJMGJ1d2ZaT05ucVJyTUNSV1kxc2VXVjhlS1RERkpDS3VfRnllV1JPc3BRSVVwcm91VUtiVDNNYVdKUzNBSVNBUHVwLWUwTmJvSk0yVWJPUUh0Wm5kNkZLeVJKM3d6VlFoVDFn?oc=5",
-      "fecha": "2026-11-23T23:27:28.000Z",
       "auto": true
     }
   ]
