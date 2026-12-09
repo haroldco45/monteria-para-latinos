@@ -1,7 +1,42 @@
 {
-  "revisado": "2026-12-08T22:19:55.734Z",
-  "actualizado": "2026-12-08T22:19:55.734Z",
+  "revisado": "2026-12-09T07:05:28.274Z",
+  "actualizado": "2026-12-09T07:05:28.274Z",
   "noticias": [
+    {
+      "titulo": "En Montería encendieron el alumbrado navideño con el lema ‘El Viaje de la Luz’ y también abrieron el Mercadillo Navideño",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcnk1cDJlRFdQeFRmdndsWUVEZnAwbi1oRkdZb0Fhbi1CcVVnNE1lRUxPcHY0OHYtc29lMkxzUzU4d0ZQcS1vWV85U19qeUNuSlRFbWx4aEI3TVJRNXZjTm9kVzlWTnlTb250WncyTVhkQVhLdjY5Z2c4cXdjdDBwdTBYWERZcU5hMDRRQktrWG0zOHBJZk40c1lXSDlHQnNPSzBaaGFmMlQ3YW0yb09FcFdEV2VDbDdpWkhTTl9OVlhGNFRVWTFpeWFoMFpQRDhsSzViU3Y2Y0VJTUZqWTRGYjNNRmNnaVpXZld4b0xPemRBenh1aDdV?oc=5",
+      "fecha": "2026-12-08T22:49:28.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Defensoría del Pueblo pide reforzar la protección del periodista Organis Cuadrado tras atentado en Córdoba",
+      "medio": "La FM",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ0xuekk0YjYtQ2EyaWctLU9BbjZtTVpOR1BvMU9UTFFmZTFKWFVra0FrWERGWUZCck9HX1c0MVNBWTR5QjVybXFZbW9oWEJQUm0xMlcxZkdxczgxMFgzZEpCenF6SkJLSHhGc0JtSUpyclI3ZVdqeXRuRU9GNFQxTTdCUTVYZWI5VDdBR2lLbDJvY2l2T2xEYWFwMjJBLTlkNVkwdzRJaG9OVzJOYkM5a3BMc3NlNGhROGtNSGI2eG9SbTDSAcMBQVVfeXFMT0FISk15SWhMajY4TWhObjRZWFliQWFxWGVIZENIbnN6eFByVDVfbzRXRGZQa0tNMk1Hbk9iUnZwc193aFliRGIwT1hsYldrTjBZOXVEU2QyLXk0THhrMnpTQVExam1fdEtBYUFDS3Izd3hNTFV3clJ0MWh3RjR4elZHMmhBWHR5QmMzOEdnSHdiTU1HVDJtY2l1RlpLNmVpNEprWk9tSkItM3UtX0ZxVF9Idk5Lbm9ZZWFNa0laRzBOM3Nr?oc=5",
+      "fecha": "2026-12-08T22:22:06.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Atacan vehículo blindado de periodista en Córdoba pese a protección estatal",
+      "medio": "Nos Cogió la Noche",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRktOVlhHMHVQcWphTFlQMlN2dzNaRmNyTjdNeW5uMHYzM3gwY3prT0ZPRVhuNlMtSXVqTHNRMlFfYm0tdURwNkpyNjkxb1RHYXlsOE00SXV6Rmo0LTFGTHZIVTRHNDBaQW5fQmI4RnptRmFOeHF1aVFhS0duT2RLc1FrWEtNT2ktb2hvdHpBQjFqazZQMC1RR0s3V0pmTWc1U3pBbXdpYw?oc=5",
+      "fecha": "2026-12-08T22:16:43.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Hombres armados atentaron contra la vida del periodista Organis Cuadrado, en el departamento de Córdoba",
+      "medio": "El País",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSTQ0SW1QSTlOczRYNDhIelJlZjdoMmpNZ2p1RlRPLXFXZHpTcE1paG91OFhvMUlzN0ZmWkJydHQ2bmlzY2Q3cVdiTkxZdHI1NFZKc3ktM04xYmowTTMtOFBFa0dfY05fem9UWTJKaEx5ekJ5ZmdVTHlUWlgySmhZMHBZM0FneVJpd0h0cWF0WGpNLVZESW8xOWM1d1JpSnZGNVg2TXV0VVBoWTk3eFdxempMcEZQMkgweXE2ekVqYzNuN0hwY2pKNHN4NjR2ZzdBVldmdzRHNG92X0tIZ3M3b9IB5gFBVV95cUxQMXl0SUNqMFpLMF9zeWc4M0R3cUF1ZFpUQWUweEljejI4RDZZV0x3VUtkci1ENzFCdUFxWHFLVGZnMmZHX3dqUVREb2VUZTFQaHIzek8zbkdkaEJSLU1IdjJOU3dNQzRfTHJCTDJmazRseFJSYW9ZYXpMMnNUQWJaM185SzZlUXdtQnp2NEZfbGJSLTVZQ0pvWUsxMUFReGwwcmZuOER6ZDVzYVYwZkNvUVpQaGFPNEVJanFvUGN6RURsRjdQdFdManE0TjE1Nms5TjBSQ1NwM3c0VTB6WU9iTlNlVGF6UQ?oc=5",
+      "fecha": "2026-12-08T20:55:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡Una buena noticia! Montería registra cero lesionados por pólvora tras la primera Noche de Velitas",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vQVNndS02WVExckJLZ0FVc1l5REladjhEUHduV1BHaFhaNV9DczllZGhuaWJGODlMR2RORzkyM0YyTDRqOUloRVhXNVRuYVF6bWZDbEt1a29ZYUdqdHA0dFlKNmNGclRWTHh2eHcyZ0dXV0E?oc=5",
+      "fecha": "2026-12-08T20:35:50.000Z",
+      "auto": true
+    },
     {
       "titulo": "Periodista cordobés fue víctima de atentado cuando iba en su carro en Montería: piden reforzar su protección | El Colombiano",
       "medio": "El Colombiano",
@@ -35,6 +70,13 @@
       "medio": "Vanguardia",
       "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEpqNzgtV2ZJeUhtY0o4MFhoTy1Rd0JwTVFmM09BVUczelpfSWYxSGlXR3FWbHNGcno0YlJjeFozT0ppdVpTc0thbUx6RV9NRUJyLWVCdWs3aW1XZVF0Sm5SSXF1T05IRXVjdjNWVjNBUWpOM3ZqTFk0V012LWw3RG85ZTNwdWExUGt0Wnk4NHEtQ0RRZUplWWZia09HRGk1Q0Q0MGN0Z2RQZzRnbUhXNWlldXJYQQ?oc=5",
       "fecha": "2026-12-08T19:39:00.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Pedimos reforzar la protección del periodista Organis Cuadrado tras atentado en Córdoba",
+      "medio": "Defensoría del Pueblo de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVVdpLTc3RDJ2Q1ptbU9TUUlBM0ExY3F4YmJxcGg0VzNQXzh0WEdZMEFlbVRhTDQ0SzlHYnBlM0RpSXlRM0xEd0YwOFVtRThya19IaFBaYWczeF94N0Z4SFhiNlRtTnFwS3VGQi1JWDJBeEYxTDUxSWdhUDNxV0NLRGprRWsxa3pBRUlkTXpsMHRySHRvMXBObXhyMUlqY3RyX0toWFlnLVRuS3oteWgwS2tXM01Fa3JCeVFjSGFOU1Zvb0NjaUcxX1U1eEk4eFRFX053VDFuYVVyQQ?oc=5",
+      "fecha": "2026-12-08T18:59:05.000Z",
       "auto": true
     },
     {
@@ -983,6 +1025,20 @@
       "auto": true
     },
     {
+      "titulo": "Alcalde Hugo Kerguelén lideró Consejo de Seguridad para reforzar las medidas preventivas en Montería",
+      "medio": "Alcaldía de Montería",
+      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09UOWtrcmVibGRpYlJQSUZZc0JHN20xZkpyTmxEMmVZTDZNWjJWNlZXNFd5MXlXRF9VZGlZSkNNNGxBUGFmOFJZbGZOaVQ4eHVmSHYwLTY3Z0F4R1c1ajJIRVN1ZFN0c3NEV0ZUWm05MUwtMUVka05Wdl9KU0xjWV9IX3lLSUVuY21DS2poZjdDS09MVG9VQ0FvQVZORlFSTHBHRmowZk5fY2hrZUVFcnktVFJPUDlFa012NHNJZ2pvYkI2V21QMU5kWGVFWUY0WnNIX0xXcUQxWk1Obm9NazFR?oc=5",
+      "fecha": "2026-11-26T16:29:55.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería declara días cívicos el 26 y 27 de noviembre por las Fiestas del Río y mantiene la atención al público",
+      "medio": "Alcaldía de Montería",
+      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQXNxTG83Z3J1ZGhPMm5VNkdYeHpXbkxodl9UQ0FQS0ZRNmZIa3o2NFlId2FzbjEtMlprRTdjUmNvX1RoVzFwTHlqV09WQUZMRnFiNFVHSklqQkl2VGhZc1FKT1dGQWpaWGFLWkNfWTh3LVF1cjZ5d0dIUmZVTG1Kcm9jOWNiOTJDLXhLMHp6SUplODFNQTNTeUNMZlZrRWRmbm9OZ0xGY21XTEprVThvYk5SenhnS3ZaV3plaFVXQ3Zqa29aSno4NmlPU190RGl1VF9XaW9rLW5OZWdHYlNHc1g5X3ljZEZCaS1XaVM4cDc?oc=5",
+      "fecha": "2026-11-26T16:29:55.000Z",
+      "auto": true
+    },
+    {
       "titulo": "¡Montería está de fiesta y con días cívicos! Desfile de Comparsas y concierto gratis",
       "medio": "Alerta",
       "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaTdESFkxT2dncERIcWF0ZkJaZGZSX2gzSUlZa1FRQXhBWXl6WWhXWnFVOERDcjZEblI1eVUySjMtbGZqYU9YQVJlN3dVVEZBMXhNWEtoTGZSZjQ3OF9qV0hqeU9zTjZQOHoxS1l2dGFCU05Ya2Fnb2RGMkxWbWpZM19ST3NzamF6MHBWZ3hSS2ZXSkQ4Nkp5elNtaE9NZFdTQVpJTjRnbHZYVUVEdkFLZ2FR0gGyAUFVX3lxTE1US2hFNnoxcWtFb29kckVMWVdqQTRVV2NLcHNkWHlna2hoRERhUXkwWVZ2QTlHWDRPWHhURmY3UG1tVmdkUE85NEZuWkNJR2RXQk5fUUtBVExVSTdvZ0pqaDFzcjR3LWJaWG9ZQWFOc2NEbVRfU1J1cDdhSXRTRFpFckplVmtoU1ZJQVlKMVV3eXllN2l2bnYzRm1aT0tGemUxd1JGVk9DQjlnY3owVUxJQmc?oc=5",
@@ -994,62 +1050,6 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UjQxWHZuRkNaYmVvZS1KWWNiZTdLcnlaVHQ0VVAycGR5YXpFYlE3TGt5NU5ZTG44T3oyVE92T0lIaDkwdGVNMzlXUk9nbmZvVG9mVFF2eEFWMXdiaFFlT0cxajRHUUVOQkZvVDR3?oc=5",
       "fecha": "2026-11-26T15:05:56.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Declaran cívicos los días 26 y 27 de noviembre en Montería por las Fiestas del Río",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2NkUnJfS1BXc0JUd1VRZmd0WHNfQWJvLVhHRnB3RnhfZ1ppM3FBclJhYVlwOGdDMTZNODU0cmp2S01aZFJJcXZoQmhaX3BuUVZGaUpoYUJicFFKYk5hWTkxS0RmdWlXSlZQVVpaWjJobDVuSWV4RTktMklQWTk5ZDh1RmlzSV9NV0MwQVNDcHczMkJuMktIb2VvS3lSSkppQXBkOXFwVngxd3RZRmN4R1NCOU5LZXpf0gHMAUFVX3lxTE9odEhVa09ucEMxSkpFZUM2dG9PY0Z1Sm9HMTNuQWpfcmpKb2VnYnBFbnVBVTFPQmFKSV9tX2k5Mk1JSENULWRzYkd6d2pteUYwUng1Wm9nZTF5WUtKQUx3WmNXbUE1Ui1iM2ZSclh5Zk1PMG1qbmU2VVZjTW1TanZiWnlYdnFfRENQU0tKbUs0SnppQ0JoWlhJQ1RSQmctb29PQno2QzhVSkZqdFI3Vzl4Mk05cHVQcG1jbGllTFRwNDN5amNYSGpvZTJKNg?oc=5",
-      "fecha": "2026-11-26T14:54:07.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Incautan cerca de media tonelada de marihuana en zona rural de San Carlos, Córdoba: no hubo capturas",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX3NqTVlpZ2llNWYzQURndWRyemtaT1JYVlVNMnZaeVpkRm80QlR3Y1lHWFFkdlNEMU5QTHBUeDlGa1dESkVLdi1Zck1hc0dJemZWanUyWlQ1S0JrRmNjbzNsdEtHYXBQNEgzS0d3MmRlVnREUjFVOFVWUHUwMUZsLV9VU0J4M0d4VE94S1hXMmZ6VVZDTU9NcjdnVnRHRE03Y3R1WEw1S2NzSjc5TjBvZlJ0WEpJcFZWdzhrbmN3N3g1cWRaMFd3cWlKNlhBdHlTRjY3bHgySUJYcE00OHp5anFR0gHiAUFVX3lxTE9fc2pNWWlnaWU1ZjNBRGd1ZHJ6a1pPUlhWVU0ydlp5WmRGbzRCVHdjWUdYUWR2U0QxTlBMcFR4OUZrV0RKRUt2LVlyTWFzR0l6ZlZqdTJaVDVLQmtGY2NvM2x0S0dhcFA0SDNLR3cyZGVWdERSMVU4VVZQdTAxRmwtX1VTQngzR3hUT3hLWFcyZnpVVkNNT01yN2dWdEdETTdjdHVYTDVLY3NKNzlOMG9mUnRYSklwVlZ3OGtuY3c3eDVxZFowV3dxaUo2WEF0eVNGNjdseDJJQlhwTTQ4enlqcVE?oc=5",
-      "fecha": "2026-11-26T14:15:49.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería declara días cívicos el 26 y 27 de noviembre por las Fiestas del Río 2026",
-      "medio": "El Meridiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYW1sa3Nfb3dZSjNkajlZZS1CdHpJVFFaZER5QVpIMWM5emxFRjBFUm5jQ1B1RzJ1YmFSUG5RcVNfRFh5azAwWnFseS1oT1V1NThvUGtmWVNoYTE2SUVNRlkwdmo1d1pRSFh5Zi1HTXJXWWJfa0JXaGVTNmJXaF80eVVIS3JwMS1ON1kzelZ0dWlzMy1KSmRGRV8zdUl2TlBRYjlOSWhpQklvSDlIaWJLdnY1MmZUNnVvUzliQWFUZXhrUnJoZW5UMw?oc=5",
-      "fecha": "2026-11-26T13:32:56.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcalde Hugo Kerguelén logra que Montería se integre al Tren Caribe y anuncia un aporte de GIZ para los estudios de drenaje de Monteverde",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZXc0UkY2d0tzQ3VzVFVkanVERVJPcjk0ZS1JdTN6RTZnUWtwOWNabzMtbS1tal8zcUlEb3RZbFBySGR0QTJRQzljVTU4aWxlMXZCSHdrM1JXTndMeVFsN1JmY3JkRGVfQmhtZHpwMnBjenZxbkZGOTE3M3dwNWJiTEZsWGN1S2o2Sk1DZDhVbExPN195Wl9hV2FQalNDWGRwTVRmbExKSkRVd2lYdGdNSEVjRWhaZ0RZb1ZTMnhSMjZJLVVobnB2RTU2QUVRQWZQcktSMGwwdDhTR2Q0LXQxcG5ZRng0emwtNjNYNXZBa25yTWVndWVGRUdRMlBDdS1jX1Y0U3RoSDZZMzB2ODdkbDFlNA?oc=5",
-      "fecha": "2026-11-26T05:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcalde Hugo Kerguelén logra que Montería se integre al Tren Caribe y anuncia un aporte de €250.000 de GIZ para los estudios de drenaje de Monteverde",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMGk1ZXA0YWNjWXdEUG9XOEttMVFwMDNXUzVxb3JNYjdTeHpxYVFjUHA5c3ctU1VrQjhuM0h5TUJ0OHVhTjhzTW50U0tfU0V4ZEUwaDA5a2IyMmZEVW1leUFTYnpGVDdvYmQ1OGwtVjlncmtCQkxwZjVPUnZvcFpNMDQ2X0RIUTY4d0ozdF9zWUZmTnNqVnRIWlUtbE5TdWFSS19mYVZVaEpId3Ftekk4UGFMeVRLUDZ4NjRYNE9VYTlMTUl0ODdweEdHcGEyZGxRaGFCZHlZckV0R01zNjNEdkhncEhCSUc3eWRtWk15cjB1aUdySjR4ci0zVF9SaEpGbDk5bEtWM1hMZ1hENXllVVBCQndlQmxwb250UFlnU1VwM3h2?oc=5",
-      "fecha": "2026-11-26T05:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Refuerzan medidas preventivas en instalaciones públicas de Montería tras atentado en el Meta",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObks0TTFiM0NjVkJFWS0tejZCNVAzV2c0QV9GTTFtUld3X3M0X2FneGhxV2pxOW8xdmdJZUo3NVJ1Y0JaX1NsZDJyMmt0UUxmTm5aZHlXSHdyRHJPR1ZldmdvUm04X0o1SHZTaDRrY2dCZGRqYWxsQUlJTVBYcTNHaURFYzF0b193RlhIdDZOaVF0T1RTVThkLVhYR1pwYzRxclVTR2g2cGNFdkl2WnVYd294TVVVQkVCd3NTbHNmSUFja216OFHSAdoBQVVfeXFMT3UzdUk2OS03d21TSXc3ZmxTT2RXMkdYeVZJMThrSW5xa1lIN3RxU25tdnNVRHdPa0tyTDA2VDROQldIUzlxemNtNFJVSjhiakJBMHBKV3R1MHhrZDktWVB0MjFPNGNNZk8xenRiRzJQY2pTZzVRVVIxMkplX0pxLUdLM3lQeDlBTmlPUDdqQ0FOb2wwdkp3UVk1QmhyaW1fQk5Lek01QlBKeDdXQXBQZUNBOFNBLXF0QzFEUk9xYzhyeUhfeEhZT3VVSVJhWGhnZFdfZGFmeTJWcUE?oc=5",
-      "fecha": "2026-11-26T00:32:01.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "UPB abre en Montería maestría en Regeneración Ambiental",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeThybnlhNHQtNVJtNzZhUHBLaDlFT0ZZRlpBWWlCMVNuM2JQSGJJNjhZUUVlMTBmbnVBVEtPYWFndzRpOG5zNFJDa0ZibjNNZ3FzUDVQYy1ZM005VmZlVkNJdHRCT2FHQzAwVTZTMHNTRlZGZUZqMWlkMS1XcXUxcg?oc=5",
-      "fecha": "2026-11-25T22:59:03.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El Desfile de Comparsas y concierto gratuito con Farid Ortiz en el marco de las Fiestas del Río es este jueves en Montería",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNVphQWs0MDBoYmh5QlJUS3A2WEh3cGczOVBrbjJBcTJmSTNxTS1NZWRpem1yRFZhbFNHZFYyenRrZXI2ZXBHUjYwd2QycnhQa1hSZkM4ZlZRRUZ3b0FaU2NydFpwYmd1em9rMndiSzhnX0NodUh1WWo3NUkyYWQ0YWhnV3dBN1liX0ZLNXgtM2RocF9fLTBMR3cwRjIteGJlM1BGY2drUVdRc1NaVGRYSjdnTlhGX0NqVUlOU1FMSHAtVUU0UE1henZELUhlaFEyVzN6a2Z6UTVhYzlKRVRxUWlVWGR6MVJTMDNEVEV3ZzNib3BzTFQ0SjI1QTc?oc=5",
-      "fecha": "2026-11-25T20:27:50.000Z",
       "auto": true
     }
   ]
