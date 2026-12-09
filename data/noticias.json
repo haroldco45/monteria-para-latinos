@@ -1,7 +1,63 @@
 {
-  "revisado": "2026-12-09T07:05:28.274Z",
-  "actualizado": "2026-12-09T07:05:28.274Z",
+  "revisado": "2026-12-09T22:22:37.145Z",
+  "actualizado": "2026-12-09T22:22:37.145Z",
   "noticias": [
+    {
+      "titulo": "La FLIP rechazó el atentado sicarial contra el periodista Organis Cuadrado en Montería",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlJMODdfbllnOWxIaHhsVVp1MC0zRDFRcEhoQnR5WlpWV1duQ3Rob0pCSFNNcGFNM0I3YmhUT0x4U1dyWkprWl9vZDlJeENmYlV4YjROZU42MExJbTNHNWxneVdkM21peVNzTUtiMDJBUUdhbktrT2lMZzJtZUw2akdmNExZMHdZUkdkZEZMcWZaMzA2TUhFWHdLVVZnRFZoT2xRUjdsN09xT0dKWWMwel9ZRE9kalNzVFpYclN30gHSAUFVX3lxTE52amR6dmFTUl9iNk5YTHR2YjdVb2NDVjk5ODB0a0ZvaXp3RGUwNmUzSU5pQ1FYMEg1X1FGZ2F0TXg2LW9tdXkxUVkzSDhTNTBiekIyM0cxMWc5dHM3UUY3bk1KYk9maGlBN2NMNDdrQ0JIcGdYSW1XM3NFODJlZ2JQbW56eFhiNWVLU0JHY3BKTFRmSzc5dDU2WGlyei0waUk0LVFnRDhxRVhhTjVpZkk3WjhMMktiNnB3WDVoUHoyVnFIaU1pQS1iS0ZYWUNKWVhwZw?oc=5",
+      "fecha": "2026-12-09T21:27:28.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Viajes en moto por aplicaciones crecen un 78 % en Montería, Maxim reporta aumento de usuarios",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bFl4cC1NSEhFa1o4MXRpNTdLdEl4d3RzOHRtalZXLWZwQldsQmxQa2ZBX2RacURiMGdaWW5mUTN0UHprUXZ0MVZXUEZLeFhqVng4N3NmWHVwMDNwWXZKc2JNZTBseUdWQVpPRWxnY1l1MnJuR0dXRGcxQQ?oc=5",
+      "fecha": "2026-12-09T20:13:34.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "El inglés abre nuevas oportunidades para 300 niños de colegios públicos de Montería",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12OTJ6bEtJdDdXaWd6THVfN3RvRlRPNnlDOHVjZXdkZjRONndWTFdiTkI0UVlQck84Y3VoaTF4OUYteGxyYVpVZ0xzbUxaNEUwN3dpQWZ4c0xIX3FxSGFmQ29qMFhXU1NPTHZYS0NxU2dqSWVoVENLVw?oc=5",
+      "fecha": "2026-12-09T20:10:20.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Unicórdoba entrega kits pedagógicos a 300 niños de Montería",
+      "medio": "NotiPregonar",
+      "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSXd2OXhCbnpOU0lpVTdLX05rTWx2a2YtQ19RZmdzOENEWno2cHdwamxuaHRBQ2doendIRXZicmlOMEJRUjVzbGMzWjdBVzBwbzk2d1hIRUxhRHlYbkl2cmUtSGhfZUFoT0tRTmlFQzhEbDNvQkJXLTJUYmt1aUo5TTdtcFdHOF9UNUpUVXFR?oc=5",
+      "fecha": "2026-12-09T18:44:42.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Entregan kits pedagógicos a 300 niños del programa ‘Bilingüismo para la Paz’ en Montería",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYTQ4UDEzMkhXMDg3UThEOXpNb0R3a0dtRU84ZGdMSFZMTmE3X0k5VkU4VU1jMFFkTUhMX2RNNVlRQXFBZklGakQ5NFBET0tobTBVYnR6TzdpWHNpMkoxakhRVy1iX2JVaGg2b3V5NTU4c0ZYS1lpczVVZzh2bnp5MWtTZDdhelFia0JWVklyQ0hrTXlScWtoNGNiLWYzYnNSMXpYaUE5QkE2NUYtdGFXYVJKcG03eEE4Y0xOV1dncVVGdHN2V3NvTHhwWVU?oc=5",
+      "fecha": "2026-12-09T18:10:27.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Cierre nocturno de la avenida Primera en Montería terminará el 1° de enero",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjkwSnNZMTRhN25uc0FwQXhsXzM4aVpVWEhzamhhd2gwN1NBejBsNzBvQUtXOWZXWWpyZE5LQVZjUU1IRXY5YV9pY0Q0eVRkMmRPbDVaT0VLajNLM1BjcURqajFocnY0V05uUHpqUzV1QzhwdWJLd0hBZ0VQZGpwYW9CMkVMQTNGbngwLXlzd2JubF9LY1BvUQ?oc=5",
+      "fecha": "2026-12-09T16:18:19.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Capturan a cinco presuntos extorsionistas en Córdoba: habrían intimidado a más de 700 personas",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2JJOUJFeHlMMHBhaHBUbHl5alFJOU5Wak5oOXI3anZwLWdOUXRQVU1mY1NOY1dSRjNTY1NMR2pYelZaTHpZMDZZdFo2T2dJR1ZKTkt2YVNFaEppakFLR3BRUG1CVlB2SkxPa3lCZmJCbHdBUVpQRGtZOVpVOHdReG5hVWdqQ0RIN0Z0MnMtTDdmUzZ0NUZjNmxfNFZvLVJYMmhpUGJoemJrX3IwUmlXRGlmX2s5OEZWLUNhcWlRN1VXd3ZDUkVN0gHbAUFVX3lxTFAxd1RSWlg1SjVPcXNpQ0Y4aDZiLTQteDVKZWM5VGhCMklaNjFidW5tS3gzZXNpOUd1N3dvak5CT01MN0d1U1E3SGJueS1ncU1CaUlXa2NEWlRSQlFfOHRuTTJrQmg1MTVTV2Q2MUxleVc4cGhnWGpwMmQ1UTRfME9JS240aEtTM09uYlBnckZaMjhUTElMeGpwaWtKaXlaSGxhWmUtZC04dTJQUF9iMkJvWXd0R0VwZUJ2WloxcnlUVGxVdnFSUDBDdzU1VkNkMFl1dlN3c1pjLVFvcw?oc=5",
+      "fecha": "2026-12-09T15:44:22.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Defensoría rechazó atentado contra periodista en Córdoba y pidió reforzar medidas de protección",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHRKa29yS05wYVBrazJiQVdjb2oycjVFS0F1em03aF9JSmhYZHJBamtMWTBEeDBINGRqM0tLVnFQWWNlS3pBRDNlZVJqMjI4U0RVX1pYNEZJRW5XTnFNdTAwODBVSjB1cHFHSW96NFpjbUNXMlh0c2FieVNWVnY0SXA2b2haOFFWYmRta2lzSG9scHlnSThLU2pVQkg1WXhFQTVhVGVTNWd2YlJwQVJoazYtZTlvQWtvNy10cXJZcy1xRG5zNmxDR09R0gHeAUFVX3lxTE03QnZXcUQ0a3NPc2NOckpVVW5Mb0dSdnJuOVNkczJucW5DOXZNTVdBSlhpOFF1MVZrQ01aWFdQZmRNcm90LXh1MzhCMTM5aFdQTVV4MXJvRGhKN21McmZ3emdYWUdGQWp3RkJ3NW1pc2wySk5uR0p6VnJaSnFvMWJDYW1Ya3gwOGFNNUtmd2RxQ2NkZ0NfRF9IZTVPbUZsSl95UW91SUU4aVIxQjRPZkE5cGw2OS1XX21HdTNBX0NrVy1wVDZKcUdHdDBFdjJVOTJuWVF3MDFMWGRBLW5JZw?oc=5",
+      "fecha": "2026-12-09T13:25:59.000Z",
+      "auto": true
+    },
     {
       "titulo": "En Montería encendieron el alumbrado navideño con el lema ‘El Viaje de la Luz’ y también abrieron el Mercadillo Navideño",
       "medio": "ELHERALDO.CO",
@@ -35,6 +91,13 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vQVNndS02WVExckJLZ0FVc1l5REladjhEUHduV1BHaFhaNV9DczllZGhuaWJGODlMR2RORzkyM0YyTDRqOUloRVhXNVRuYVF6bWZDbEt1a29ZYUdqdHA0dFlKNmNGclRWTHh2eHcyZ0dXV0E?oc=5",
       "fecha": "2026-12-08T20:35:50.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Cero lesionados por pólvora en Montería durante la celebración del 7 de diciembre",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORld3OFVQX2FLenUwdlpVc1RXU3RyUWwyOUllbTBMMllfckRLU0dWZFBaRm9mUFpuZzI4ZlVsX2VKRHM4WTI5TXQyR3ZvZFJxU2cwQVZkYWhKT3V3WE1Gcm4xM2RwSmNhM2tkMEZUS1M1bFJTY1VYMXJtb0U3TzN5ZjBfb1BRelJNYXcybjZFN1VFa1FHYkhtcUlmRVNoV1RTUXN3?oc=5",
+      "fecha": "2026-12-08T20:34:23.000Z",
       "auto": true
     },
     {
@@ -987,69 +1050,6 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMXBYME9rYzdFT1JxWEFwbjBLaGZ6MlRGMjFmNkxZS0t5c1RMSXltWVVyTTZqRUlSTnhtUmVkMGdVNXlOelNIRFc4dEh2YWp4dmV2LWpRem5KWjVjZ2w1TE8zcThtZGw0RERDNFpuUzA2cFFaWkw0ZTBXZw?oc=5",
       "fecha": "2026-11-26T20:23:12.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería declara días cívicos este jueves 26 y viernes 27 de noviembre por las Fiestas del Río",
-      "medio": "río noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZkh1LVY4a3BmbzAycU1XWU9mdEc0MGdkdllrclVSWUhsSnhpRnZ0REZsU0FkYzFWVkhHbW0xQ0xJamYxZDVLck1xUlZKVm16OUctWm9TZnlwMlA3TFRnVHZkekJEZXQyNHJrVmhsRURqXzljdXA5a3BRV3BGTXVYMFd4SWZFYnZyQTEzczRBXzZBNDZ6OWZLSHFQSUlGMFJsR05iZ3VmdE5BQXZHaDhSdGRxSEtNOE9SLXfSAb8BQVVfeXFMTVVXd2xwbEJ4ZTJmMERUaWtvaWVjTXdYS3hRRnZhcXc0aDBJRWtCSXlrVGowOHZadmlidFFoMFhVVDBVQVBWZ2dEY3MtSEV0WE1IMC04dHYwUUFsdHFwLWVuT2l1eERxMVJRQUJsdUFCbGFxQmZwd3piWldWTTRsM1BDU1FTaUlMa1RoclRvSWRpWElsOWpMWWpQTGFaSENwS2oyejBTa3VLeEVObzBYUW9CaVlmVVhTeUEtRlNFb3c?oc=5",
-      "fecha": "2026-11-26T20:22:42.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡NAVIDAD SOBRE RUEDAS! Montería encenderá la Navidad con ciclopaseo este 1 de diciembre",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04Nm9ocy15eW00eklmOUVlcUlCSTM5amlJcGpvTHJyczNWTGRyMldvU2d3V3lUVjg3ZGpqMGhSZDI5OUFOWk91QXZGT2hpZ3FIeFlxR0pBbURBR1JzN3N1X1owRUoxWWRGRnhlWA?oc=5",
-      "fecha": "2026-11-26T19:18:40.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería entra al Tren Caribe: el corredor férreo dejaría de limitarse a Santa Marta y Cartagena",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlJlZ1ppX3lKMHdBWERtZkpfeUF3QU9ZZklHN3lLejdkUFExTGV1ZW5hbWpEaU5ZLXlOU0d5T2NVSXNNREg5M2JWN2o1Tm5KU3NheF9lWFRLTmRSUWZ6MWRlVWh6cXBjaS04N2VITDNnSTJyYWowcVhlcXNodzBGTkg1NXl5MHVRVl80OVBJa01sRFQ5bERtR0dlV3hpWUhnOFRwT3NPSVpqSVRfX3hfc3BtMnI5QQ?oc=5",
-      "fecha": "2026-11-26T19:17:36.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Por Desfile de Comparsas de las Fiestas del Río habrá cierres viales en Montería desde la 1:00 p. m. de este jueves",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNamxlNnE5ZS05aWJoMVBDQUp6c0F5cXAzUzVMMDhzSnE1RDJxUDhMQVJiNElud1hsYmxlOHgxWXk4eTN0cE1CMDR6ckJQUzcyd3RFWVVGUTFuencwQ1ctczJwbE1YNHRKMmQzdmpWc3JObnZHYmZ2a0wzd3ZQNXdlSExlcFY4ZFNhS0lmYTlTSjNaMnBGZ2E3TTV4ODhfbDdqZlo1YUlaUjZMa2lQUTlwM2lOSWVsYWdBUGxEbk1VTk9pWnpqVEVSY1pZNGtsNXp1SzFwSVpCMUIwR2JwZDlxcXVWOS1qMDQ1TW9zcUV5OFNEMUtITWU2Ti1YVzR3QTFOYXZNU00yVG1RQQ?oc=5",
-      "fecha": "2026-11-26T18:51:26.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Farid Ortiz pondrá a cantar a Montería esta noche con concierto gratuito en las Fiestas del Río",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xR0lVZnVROUdOVUItZ3Q2bFQxTjl1X2tTZ3hUSGZWSldMV3hVLXNsUEFCRE5XTjJDSXRlaFNIaEMyeGIzemFzdDBfc2t0ZlQtamRJdDFuTG0xUkxXTUN1WWNjd1JyMHJzb3NCM0NVY1ZTUkk?oc=5",
-      "fecha": "2026-11-26T17:03:03.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcalde Hugo Kerguelén lideró Consejo de Seguridad para reforzar las medidas preventivas en Montería",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY09UOWtrcmVibGRpYlJQSUZZc0JHN20xZkpyTmxEMmVZTDZNWjJWNlZXNFd5MXlXRF9VZGlZSkNNNGxBUGFmOFJZbGZOaVQ4eHVmSHYwLTY3Z0F4R1c1ajJIRVN1ZFN0c3NEV0ZUWm05MUwtMUVka05Wdl9KU0xjWV9IX3lLSUVuY21DS2poZjdDS09MVG9VQ0FvQVZORlFSTHBHRmowZk5fY2hrZUVFcnktVFJPUDlFa012NHNJZ2pvYkI2V21QMU5kWGVFWUY0WnNIX0xXcUQxWk1Obm9NazFR?oc=5",
-      "fecha": "2026-11-26T16:29:55.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería declara días cívicos el 26 y 27 de noviembre por las Fiestas del Río y mantiene la atención al público",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQXNxTG83Z3J1ZGhPMm5VNkdYeHpXbkxodl9UQ0FQS0ZRNmZIa3o2NFlId2FzbjEtMlprRTdjUmNvX1RoVzFwTHlqV09WQUZMRnFiNFVHSklqQkl2VGhZc1FKT1dGQWpaWGFLWkNfWTh3LVF1cjZ5d0dIUmZVTG1Kcm9jOWNiOTJDLXhLMHp6SUplODFNQTNTeUNMZlZrRWRmbm9OZ0xGY21XTEprVThvYk5SenhnS3ZaV3plaFVXQ3Zqa29aSno4NmlPU190RGl1VF9XaW9rLW5OZWdHYlNHc1g5X3ljZEZCaS1XaVM4cDc?oc=5",
-      "fecha": "2026-11-26T16:29:55.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡Montería está de fiesta y con días cívicos! Desfile de Comparsas y concierto gratis",
-      "medio": "Alerta",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaTdESFkxT2dncERIcWF0ZkJaZGZSX2gzSUlZa1FRQXhBWXl6WWhXWnFVOERDcjZEblI1eVUySjMtbGZqYU9YQVJlN3dVVEZBMXhNWEtoTGZSZjQ3OF9qV0hqeU9zTjZQOHoxS1l2dGFCU05Ya2Fnb2RGMkxWbWpZM19ST3NzamF6MHBWZ3hSS2ZXSkQ4Nkp5elNtaE9NZFdTQVpJTjRnbHZYVUVEdkFLZ2FR0gGyAUFVX3lxTE1US2hFNnoxcWtFb29kckVMWVdqQTRVV2NLcHNkWHlna2hoRERhUXkwWVZ2QTlHWDRPWHhURmY3UG1tVmdkUE85NEZuWkNJR2RXQk5fUUtBVExVSTdvZ0pqaDFzcjR3LWJaWG9ZQWFOc2NEbVRfU1J1cDdhSXRTRFpFckplVmtoU1ZJQVlKMVV3eXllN2l2bnYzRm1aT0tGemUxd1JGVk9DQjlnY3owVUxJQmc?oc=5",
-      "fecha": "2026-11-26T15:15:39.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡POR LA CONQUISTA DE LA SABANA! Vaqueros de Montería abre su temporada ante Toros de Sincelejo",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84UjQxWHZuRkNaYmVvZS1KWWNiZTdLcnlaVHQ0VVAycGR5YXpFYlE3TGt5NU5ZTG44T3oyVE92T0lIaDkwdGVNMzlXUk9nbmZvVG9mVFF2eEFWMXdiaFFlT0cxajRHUUVOQkZvVDR3?oc=5",
-      "fecha": "2026-11-26T15:05:56.000Z",
       "auto": true
     }
   ]
