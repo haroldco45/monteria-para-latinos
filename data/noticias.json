@@ -1,7 +1,70 @@
 {
-  "revisado": "2026-12-09T22:22:37.145Z",
-  "actualizado": "2026-12-09T22:22:37.145Z",
+  "revisado": "2026-12-10T10:45:17.668Z",
+  "actualizado": "2026-12-10T10:45:17.668Z",
   "noticias": [
+    {
+      "titulo": "Tercer puente sobre el río Sinú supera el 56 % de avance y marcha por delante del cronograma",
+      "medio": "río noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXdpQnJnUEVZVXZhdXM5WWpqRVc2SWI4YVViYnJXVTRWaEQ4ekJ3X2JDV1NRak03RXhuMFpxc3FXU1B5elFaTFRweTk4RXdhQ2I1ejh4Yl9nb1hadHE1cnJ4UU5VZ3Z4dlhQajFweFFDNGI5OTczYk9TY0NzTlJtaUUwQW1tdVhBeTAyUWkydG9FT3pZMXRXeDhPMF9EbWRTTkllV1lWNW9JcGM3anJqZ0xjS0nSAboBQVVfeXFMT0lZdzlOWnZuaENXbFM0blJpeGFRTTlLS3VIMVp0eFdXRmNqQkRQY2JMNGwyUTZCVlFVOFNvNUw1QURUWUE3bGs0cnVKZElkc3dKbG5FTjBQM1poQjVMSXNWLWZqT3AyeFkzR1RkT1NZMGp2OW9MQlpNcG1tMEloSGNpV0U2dWNKWm9RakdzVnlEMXphLXQwZ1R1U0V2dzVoLVdPeFNYSVRIOU5BR3lwX3BIUnQ1RUtxODJ3?oc=5",
+      "fecha": "2026-12-10T04:22:56.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "MinEducación anuncia vigilancia especial en la Universidad de Córdoba por presuntas irregularidades",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzhFMTR4aUFWeTcxZ284a0RobGJyZ1hGcXNqTzVKVDFXeXJJcV9xSmlXb0lCOUZOUEt2VmU2bGtsV2FHQWxWSEI5ekVqZTI0cGx6bHhVY3FZdVpLSWpQMjFHVXdDdGFXVW9oTnBCVHI5YjJ1Tl9HWDNtclNpcm5jMEpOWHlZVDZPSG9OdUh6c1pZaGU4WVBGSnVZamF0UE9VdFRzb3VaR0gzTERoQU1CcFhNMFBnWHRNaWFraS0zb3ZJM3NhYnp2MnRveEhfVlXSAeMBQVVfeXFMTUp0eWJmMnVfTWlKZ0ctWk1DZzlSQ0RLdUtwUml6NlZnUi1tRUNaYVY0ajJsNUpPZzFKd1k5SHJVbkZJQTRidThOZTMxMnJid3Fqc0tzTnBaOWQ0ZlRPTWJQSWF5R21zVm1Eb1lIaUhFb3Voem1wdGF4WnJHR0lxUTk0bDB5aF9xM09lOGlBVUN5NDVYa0xxT1psaW1yT3lsTFBVNjNWM3lPQkpsNG5WSmFNTzhudHVBWFdGWUxncHdjMEN4dzl2RWJLUlVVQmFXLVFWOTdCaUlXUjVRYUdtOW9LRUk?oc=5",
+      "fecha": "2026-12-10T03:16:20.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La programación cultural del Biblioparque David Sánchez Juliao, en Montería, se extiende hasta el 19 de diciembre",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUW5CUDNYcnFLX1JKa1pkdGRleTBraHJ6eGhQZko0enpCdE5OZ1R6VmZsVGl2X2NrQU92b2RNa0hVZDBiOUMzMFh5ZnZka1VFMFh5WHg4YVZNRmdmSG5icThKUkFxaEF3ZDBrTERJUUw3TFJubnc1dW9tT3RpV0V2djBKaDBFVXplcTRhcTAxZ2M3bTM5NkxoU2ZmNHZCZ21lSHZUYXNDMnNjbW1YcVY2Y0s1ZWR1YkJ1SDZ1YTB4UDdSeG5XRkQxdk96OEVyWWZwblp1LXpGZ0FuWjUzQzRwWWplSmozTEhDcndaVkZB?oc=5",
+      "fecha": "2026-12-10T02:45:40.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "A cuatro se eleva la cifra de quemados por pólvora en Córdoba: no hay reportes de menores de edad",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXRyUTA1bU9WeTRhT3lfUUZXYWJfUG1qdGRMYzFnWUdjZ2c2WmR4T1oyTkplLVg1YmdEZTZjdWpoVGNvQVBCRHpKZDZzOGtYa2o2eU8wY25Tcjd3amQ5cWhxMG9iQWI2NEhSc1pGcmVSNVNxQU41ZkpVZ2JqcC1zQ0VGeXlvVzNzWTNOZUl3NzVlWlRKRG9VSGZac0doWGxRYXZoUUxmSlFZVk1kZ0o2ZWxkQUI3V2s2ZFdkYm5HUDNyOHBKS1VQbk5VNNIB3wFBVV95cUxOc01BYTBSbmZSVEkxSTJoQWtFYWlMbUVLRTVPRnpwQTZ0aHNGZDhWRThUNHliUEdUakFKOGR3Q09IRDdFV3lvUEt1UEN2X3B2M25RS1hVOFBLT0ZlRDV2dnoyWThsWE9oelRsZWQzLWoyUV9VUUVjT253dkNsSE9GT2ZwY19uN1paUmRURV8xbkZsUDJIWWhFTTd1enNTcV8xOTh3QjFvZVJwa2FkMUVvRlpONHVVN0ZablFYZHJ3TW8tdHM5dW5OZk1JdU9ZQVBzaG1IdEc2bEpUSUlkM0dz?oc=5",
+      "fecha": "2026-12-10T01:15:53.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Presidente, Montería está con usted”: Alcalde Kerguelén rechaza atentado contra De La Espriella",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0JZT3U0RTdFS3k3UlZSUGplWVdmMUsyX3F6RjJUd3pvZ0Y0WnBIOVo1MVJWX3JJMHpjdUVSNlFrN01lUHBlYTMwWDVxQWloQm1pWnFhX0pCT3ItVGZ1LXd0Skg0akE0MUNEcEdmY0V5V3RhY0xKdjN4WVZoN296UXV6eU56S2tQbG1mSzlVUVVYOFZQRGRTalg0QnYyRWdETjBwdG5BSWN6cV9wZU15UVJn?oc=5",
+      "fecha": "2026-12-09T23:25:55.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Tercer puente sobre el río Sinú avanza a buen ritmo y supera el 56 % de ejecución",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DcFZwenJSWlpZYW9OMzc5OGxiQ2xCNDFWRXh1SEh3c0VkTDBXLURuSzNEZWc2QUdkTGlXamcwRjFaZjhMc1pMS2tSdHAzN3h4S1Z3azFJb3dMNzB1eUFOaWRXRzBuUmN4MEdjN0ZkV0VrQ0ZpY1E?oc=5",
+      "fecha": "2026-12-09T23:25:24.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La construcción del tercer puente sobre el río Sinú, en Montería, registra un avance de más del 56%",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVXNoMm9PdEpzNU15dlN0TUNSbk5ROWsyRVZBUlpNMEFSOVFlR1l2OHpwLWg2RGtTMUh2Mkl6cUFMVFN6QXdwR0hIUGtQRDRIdmtSbHkzdEJZaTAtWDBIR0ZUa01YRGM1QnhSNm9oN3VyQjA3N2lGYmJ5ZWxBcXp0eGQtNkZpTlNheGxSOGdMOEhDX2lVMVdWMlBoS1JQSldTV0ZWSVoyRHZTQWRPRmV4UTBBWUVROFlFbUNfSno4QWxjV1U4TWR1MjFKcldxWHZHeG5ETDZ2M2pJY2h4WjFpR09MZEszNWxGY1BXWElwUWkzMU5z?oc=5",
+      "fecha": "2026-12-09T23:12:56.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡Montería vuelve a navegar! Businú comenzará a operar este viernes",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WcTBlNFBpRC1YckU0Nm9VVlBlU0oyV0Jvbi03Qmw4S1dRT0NiaTR5X3BESm5EWUI0TFpZZ1F5UWZxZVlGWHAxMWpOcEYxcVlYTmR0UDhoQ0F1RDJlck9pa1pYM3h4czhSZFkyaDZBcHNtbkJRUFVJ?oc=5",
+      "fecha": "2026-12-09T23:05:36.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Tercer puente sobre el río Sinú alcanza el 56,55 % de ejecución y supera lo previsto en el cronograma",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMC1KM0J0eXg4MGU5cmpCX0t6T2hhQ3EyejQ5clRaVk1BTzJaYWJTUGFBQjh0RjAtc3JnbjdVOUpFeXJRbld3UlBnSFh4aF9uaDRKQnpSbUVvLW5qNklGeG5tQ1B1SWtsc2IxNGdpQkhHYUhOMm9GWnhIQWlQZzM5R19GNGtHX0UwUDBuWldKNWM1Rm1Za0hKSGRVUnVUazVqb1NvRWFyLWUwcjJKOHBOdmRldkcxTUZ3Q3c?oc=5",
+      "fecha": "2026-12-09T22:51:18.000Z",
+      "auto": true
+    },
     {
       "titulo": "La FLIP rechazó el atentado sicarial contra el periodista Organis Cuadrado en Montería",
       "medio": "Caracol Radio",
@@ -406,6 +469,13 @@
       "medio": "LA RAZÓN.CO",
       "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnRuRk9jM0dTd1prNlJwX3p0Z2pIRjJwMGtzRGVpcTlHaFhnS1dCOEFxOUYtQl9ubURSQk5pMDRhTElMejhsVUdnQ2J3V0w0NDJkOTVVQzFGUE9EVURUd3BxOGRYdUdLa09UWWkxTzRMUlgxOFFEQ3hIejdCTXZBSzM4WFZMR2c1SzBpTTBxX0IzYXdjdXZreUZvdlBRT1k3ZXpsN3NVUE1sR2FDbW02WGk2cEZSZllBNmh0UzRR?oc=5",
       "fecha": "2026-12-05T15:06:46.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería entrega viveros para impulsar la siembra de 90.000 árboles",
+      "medio": "NotiPregonar",
+      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdmItMGQzRHd4LUNpWWU4SU1rVFB3cTVlS3JpMTg1RGVkRDBmTUpzOE5YUERXX0NFcEFwbHJBT1J4aVY3TnVMaGlIYVJqSXAyQVRkaVN1VERJd0xGdDlNaGl3MnV3UldWc09LckdHT0IzUUJYa3ZTLXFVc092ejFxcjNXVzQxbndqQWVsUTItRzh2TEQ3aFZxRg?oc=5",
+      "fecha": "2026-12-05T08:00:00.000Z",
       "auto": true
     },
     {
@@ -980,76 +1050,6 @@
       "medio": "Onda Cero",
       "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1pveFVvc2tuTDlNWEt0U2lvNkRQVy1Rak9kSGR2VFVOWWRVMnAwYlkzTk5OV1NBTEdHT2dFYnJwVnpHcG1aWVo5ZjZDNkViN0xxaVBoamdmV1VOMDRjNzZxb3Y0WmxKSV9uU1dscVVzWnBiS2lxUkMyZ0dJa0tJX0xaZUl5YWtPcHRsODFtZi1Eb2FLN2Y1XzktX3hUNUdSXzhRN1JzM0VmeHk5R0xFWTNra29oSmJsZ3JGd2RSNDhNd1c1M2doa0RsOTNaRjFPOExya1p3ajJGTzY2Rk42ZHRn0gHiAUFVX3lxTFBFcjEtTl85MWRUV3YyVm9Jcjc5NWppVzgtTnBqN2NMVmxtT1RiQ3Frd1lrR0RmcmR6MWtaamM2YmpGRmFIeHctVHBwUEtvX09QZURxZThWUktoVzFzOGdadVkwalN2NHVRbE1TTXZzcXp3MTBXdFNQMW5zVUZIRDBwNTVCSFhXc3hVd0lTbkE5RWRhN0FIZ2IxaUVDRmZxMVBDT0dlQWVHN2lrQWsweGVKU051UFhyNnpwdVpleldpZW1TSTlTa3lsU0NBaU0zQTFYZVN1X1hJS2NRMUdwNzlVaVE?oc=5",
       "fecha": "2026-11-27T15:55:25.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El futuro de Montería y la protección del río Sinú estarán en el centro del debate",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4NFJIdF9qM25Od0pLanBqM2Q1RzBXVFNmaHI0LW1xYXVRaVVjUGt6UlZwWDR5aVRtLXhCeWtwRjM4RTdYeUQzWHY0S29EbE51czVJZE05Z1hMRlc0WEdSa1hZT25BYjgxM1NkVXZWYmo4R3BXZDR3cGdn?oc=5",
-      "fecha": "2026-11-27T13:02:42.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Detenido un cazador por la muerte del alcalde de Tombrío de Abajo durante una montería en León",
-      "medio": "Libertad Digital",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZUd2TG9TTEhEWXFGVENLc2NLUUlYQnliQVhGczg3TFRxcHI3emFueU1fWXNSQUJldFNWUWFuUXRXbXRMYTczUm5hVHZPUmt0QnE5THZ1WV9jekpEWURzajVDcm5zc1JDLWxyNlM3dXFQakdXb2wyYTJQTjd4LWttdFlGY0UtbW1Relc4aGpPTmtlRXF0S1gyYTlmeTRFYjZTZGRkVnNZWm9RZF9GQ1d2eGVBOVNYY2xUdGpxYXZ5U2I3LUl0UTF3Ql9wX2g5WVBhUzI0VmF1dDJPNkNyaWVEdkQxYjhZSWVURlHSAfQBQVVfeXFMTW1fVXNzSElGT0Y4dlZuUXYzWWpNbHg4dTJuV2tUT2FmY1p2ci1HVm8wcnp2NElGaUt0dHVabExmQzdfSmJNU2ZaSG92NnlGYlJFUEtTUUM3Ukw1dVA0M1JCRzVjSXI0ZmV2UDZFVklBU1BkRGF1eW41c3ZZd00yczVjdFRQQVNZY2ZrcWVRMlZsMGMzYXY2aVBERXpyZFBjempnWmVWc1V2eVZMaVZUckV0R1FZcTg5SXZkZDBUeDdGOEQ2QlhNVGItNzkxeG5OTVlEbjJ3WFhDbi1hNjJQUjNQNldXbjdRRk5rTjhhdHVncTBRNg?oc=5",
-      "fecha": "2026-11-27T10:32:21.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería se enfoca en Tren Caribe y Plan Maestro de Drenaje",
-      "medio": "El Meridiano",
-      "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbTlZNHVrTDdfUEhnX2xqYWhiemktd25EZWstQlNVczRqODhGMVppdlZKcTBRSnVSUExwN1dDRUxtWC13Q2psWE5xQzJkZ3pkR2t5X1BjY0ZhZDdOMk5vaWhrN3lrbWl0ZmFNazZySHVqOEU4QVExNlFRejlpdTh2R2tkcjVMM0hZdW95Z2JyT0dxWlZIWkM2V1VFOWhfNC1GSFNsWnREVGZBUQ?oc=5",
-      "fecha": "2026-11-27T05:56:55.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcalde Hugo Kerguelén y expertos debatieron cómo construir una Montería más verde en el panel “Ciudades Sostenibles y Resilientes” de la agenda académica de las Fiestas del Río 2026",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQX25DVjVoa0ZuX2dtbVU0RzRIR0d0UFRqTmVOOTE3cm5kQ29SSzR4VmZpRlZhSnJnMnBkTkN0VUF2dnkwWncyTGxKZk9UWWwxVGNhTmRDZ0lGWTJiOXBsY3Y2WHNmUDlTN3NPVkxKVElEazlCM2NUaGEyZ2p4WXFrS0dPOUNnaV94eXNCZHBnY3VaRjBkS3NCZE95OExkbzZWSG1CaXdJbVVMRGJDdExrZnJZZHN2MjNtQVgtQ2pDRUNJbEtCUEZpQ3liUEpfNGhFQUFEZzBCUE1jVmMzSU12bW44OWZsTDVyS3p6eGJuMmR2Rl8yRFRlNDlndjVqSFEzS3RpVlMzX1dBd2E3WlRFVDBfY0Q2VjVMdnVkSXUtUXN1am5QMC1FSjhfbGFsUWdtXy1NVkRPUGMwRWpXaWRCRWUzS3h6Y1BxWmtiVQ?oc=5",
-      "fecha": "2026-11-27T05:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Royal Enfield llega a Montería: nueva sede impulsa la pasión por las motos en Córdoba",
-      "medio": "SoyMotero",
-      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFc0pIaTNyclhiZ2NscEFvQ24zemt3UGVvU1E2WkJUOTZ2ZER5UVY0RFhRWnZWRC1XXzJxSmE0Y3lNZFlmSUJFbnB2U1I2dVFiN2tVc3BPYl9TdDZuRzVQM0tIVkcxOFdmTGRTOVB4LXVrZFFWVTZReQ?oc=5",
-      "fecha": "2026-11-27T02:06:16.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡Orgullo cordobés! Boxeador de Montería se coronó campeón nacional intercolegiado en Bogotá",
-      "medio": "río noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQmVhV2FSdEUtSHY0cDRfV1cySjJnTjA1QlMxYW43T05yck5Id2hSTF9pU3dxRnQ2TzRnZFFHMGNGN0FRNy1OX3d4bnlBQk1IR3h0ckhvM3pKNF81dmozSHVvV0RUcHcwU3ZELVo0eTJkWXFPekMzSkZjd2ZCaF9JYzhfcGJnLS04TG5PQ1BDUmhDU1BQODdWR1VIamQ0OUVSa3I2WlBoRUNwOGEwZkN4R01GWdIBuAFBVV95cUxPSHlJU2t0UkxENklWUkhPTkxLcEpFWFRTTk1rMkhoSWxFTlItUjVCNHhfTVhLTnpXZU9tRnFkM0piLTRnU0pJMXNnbnV2T0FreUVaYl95Mzd1eTU0c2JUdzA4WlNuMWdjWkVVYkdaU0RJX0l4TmdHbnEwSER1SF9hWFI3aEhKeGdnNVl6NE4td2wtRS1KZGI2REs1bTZTc05fQjEtLUUzc2owajBwN3gweXlHQ3JUQ2Ey?oc=5",
-      "fecha": "2026-11-27T00:39:24.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería suma recursos internacionales para su drenaje urbano y logra entrar en la agenda del Tren Caribe",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XS2Rkd3lpWWxJcnZuSkN1VHBmNUZ0MXFBMjFzek5NZnFKOUJ3U2JlRFRCN1BQTzdaMC14MFVYNkQ2U01FcXNFNm9vUWJaUkxKODM0X1hOSEV6ZXpXd0hiV1NMcXo0eE80V2dR?oc=5",
-      "fecha": "2026-11-26T22:47:52.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería se integrará al Tren Caribe y recibirá €250.000 de GIZ para los estudios de drenaje de Monteverde",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYWN3MkJaZmdjUENUQUN0dkVDU0pNRTNrQ3lPVDVDNEF0QUVqd2tBUmpQcTNPeW5pa0hKYldQLTRpaGE3UVFhY3BaOVpYUmRmSDJDU2ZXcDhfc05Ed3FreXVfYl9vTEQ4SW80SFVTMFZLYTA1TXRFc0E4NzVQTEFsVG5NdDdURGR6aWNOY3lvRjlaYV9DN2tlZDdud0M2b0huSWxyYXBnXzFrOXQ2SDlKM19IUFZvMnIxMFlZMHctdFc1X1lfM1ZuTTc1ZzkweFBicGZUeHdRUUlJMkg1a1pwU3o3Ymk?oc=5",
-      "fecha": "2026-11-26T20:46:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Las Fiestas del Río: entre las subiendas de pescado que recobran la memoria monteriana",
-      "medio": "Radio Nacional de Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNnVYa202dzhNWll0YUZ3eGxtMFZEcFd2WmlkelZJTWZGaGdEcGJyMFczcFBrNHk4OXdQUVhTM1BiS0MtQlp3US1fZkJiVl9obGZ1NFc4Q2FEbzJFbV9oUC1RYksyZUtWSXpUbXNuNA?oc=5",
-      "fecha": "2026-11-26T20:35:44.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Cinco comunidades rurales de Montería están más cerca de tener agua potable en sus hogares",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DMXBYME9rYzdFT1JxWEFwbjBLaGZ6MlRGMjFmNkxZS0t5c1RMSXltWVVyTTZqRUlSTnhtUmVkMGdVNXlOelNIRFc4dEh2YWp4dmV2LWpRem5KWjVjZ2w1TE8zcThtZGw0RERDNFpuUzA2cFFaWkw0ZTBXZw?oc=5",
-      "fecha": "2026-11-26T20:23:12.000Z",
       "auto": true
     }
   ]
