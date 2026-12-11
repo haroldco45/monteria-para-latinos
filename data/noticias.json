@@ -1,7 +1,70 @@
 {
-  "revisado": "2026-12-11T04:20:16.097Z",
-  "actualizado": "2026-12-11T04:20:16.097Z",
+  "revisado": "2026-12-11T21:21:28.918Z",
+  "actualizado": "2026-12-11T21:21:28.918Z",
   "noticias": [
+    {
+      "titulo": "¡VIENE ACTIVADO! Yankovi ya está en Montería para su pelea contra El Traqui",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TaHozTWNCMnJ2dFdtblNlOTc5V2M1c3Q5aExIQThxYWxfMHpmR0Y0OGVEMURFdzJIdGQ0N21DZkFYTVVNWmgyWk1ycUN3NnYxOE5XNUQyLVlxSDR2NktCcTRZQUxRSXhxUGc?oc=5",
+      "fecha": "2026-12-11T20:32:41.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "La exconcejal y exdiputada Ludys Rodríguez asume como secretaria de Desarrollo Económico de Montería",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeGNTV1dHX2d1Rnh2R0JJQjhDOXdadlZ6M3VlbC1zazAzek1Tc1BJTGVqM1dNSVZYMlZXc3JWRFNmd3hRdHhjdUFCRHhZR1pObTVYRWFLQ3JnSU9DU0F0ajVwNkZwUmtRT05LaGZ5cTZPTWdGNFN6Z3hIRUhzdEF5SDJkUWs1OVB4WGxNRG9ZZGRSbHN1YndNeVRyaThnakFxZTJqTV96ZjRtRHRYdFE0RGRyU1RDNEp4RFRLOTktZEp5SmhKaG9JNkVlOHA5eWNfWlV0MXY2bTNGcDZyUFhn?oc=5",
+      "fecha": "2026-12-11T18:10:11.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alcaldía de Montería asegura que el avance del tercer puente sobre el río Sinú sería de un 56%",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3BadFI1Sk1vVkFkSHBRcno0NTdsZ1BfODFhOGpzVXdXYmpQdVBoTTgydlBlRFV6UFlPSGlyeWdFRTdzMGM0WjhpOUlOUjZSTy1MRVoxYmdmNWhaT2I3SGotQ2g2VjZYLWp4MzBTS3ZhTkRSLWFaNVJwc0ZvYTNlZVVMeUdfVUxoTVdIYkstelpKc3NWOUxyWXhScjltRDlaX0NLTGUyNjNQSWdfdk0yQkdLMmtMQzVuMk12WHRoX2paUUkzVXRR0gHbAUFVX3lxTE95X2Y4ZU93bFVJbm1IM3BMZVNSbDA2WmRSSXY3b1ppMmJyRUpLSzltM05aV3g2VE1wMWFYNU1DZkJadDV4b1UxQkFmSkxlSEpBWkZwMGU3REFfWTB1U2l4WDNmSXhISkZWSDAwY2Z0NEF3QlRWRUdrRlhJOTg0c1JPa25odk9Mb1VBLXFmSkdFY0pXdm5FOVd4dExqc04zZ1VJSWtLZFdvYWFCOGNtMVRZcTcwQm1tSHZxTFEydjM5VWNlTllnVGdDVHBnSl9feEdRVkotMTh4Vkxpcw?oc=5",
+      "fecha": "2026-12-11T16:03:40.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería es la segunda ciudad que más crece en población en Colombia, impulsada por la inmigración",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc3loSUZRb09Nd0E3aWpnaGVPa29tLTZBM1F6Tm9ZTEh1elZZOVlNUkhMRVFWc05HODB6Z2RZemVjd19pWVVWUThnRDJhU3NhOXJCX2M4emxVeHU3Y3FrWGFoRndwMExKVjVEZjlSWnJqOU5hTFZtcEhMSjNGbEFxSjZiTTVtajBwWTJKN21oQ0hFdnVrbEFnLVREV1UyemFPVEdkVFNwSkFVRVZwbkE4cDRhWGtCb2t0?oc=5",
+      "fecha": "2026-12-11T15:30:56.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "En Montería 300 niños fueron certificados en inglés con el programa Bilingüismo para la Paz",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRnBMY09fLVI4OUVUb2JQZDBvTTdvOWdqaldBanJNSnJYX25BLUpmMWkzLW1pbUJ0ZUtuTE1YNHZzc1dKd0hvTUZicmdJbFdmRXFtM3dRRUR4QzRxbE1RX1BTZ041TUF2Y3FmVDdZSVdDajVYeGNjcXQ5T3NnNmt6RDR5c3U2cHd2Rk9ab3gyeE9HelF3TmxyQ0V6aW5uWm1qc3ZpNnh6RkZ1NmZrcFNlSXUzcmV5TEJHTExCekRwR3drZEplVzdpVUNhOGpKVkJYb3paYy04aWVJdHZhZUJZRVRTcWVCcWxZbXRid3BB?oc=5",
+      "fecha": "2026-12-11T14:35:01.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "300 niños de Montería abren las puertas a nuevas oportunidades con el aprendizaje del inglés",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KdFZRYTNCOWJCNFdTZVZZMm1xNmJuNDVLWjg1UVREcjl6ZC1sRUlnX0VPQ0RhNlpOajBRU0JRcTdrcTVsckk3eXg0NjJVYmgwOWl6cnlwd25WZERCdTBTVnk4OHJ4UGh2dlE?oc=5",
+      "fecha": "2026-12-11T14:10:29.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alianza entre Alcaldía y Unicórdoba impulsa el bilingüismo en Montería",
+      "medio": "El Meridiano",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzF3MUVZVkFJeEV0eDNVdXpVc0hrQVB0Wm9Jd25jVl9CcHQ5N2Z4eHlNWmJ6NVFhMk5IRjVCWEFwQzZ2TncxX2tRZDlwQVNqS0JvSUd1c3N0ckhkQTRQLTRQNWZ6RFJieFZTcVVCclZha3dyeDIzazNCS1hTS1pzZDJfSFJScVVMYUk4WjhqNDVUMlBNUEJxQllBdmlzY1JkVFQ4UzBONDFDOG1meDlkTVR4dGxGRDhP?oc=5",
+      "fecha": "2026-12-11T14:04:39.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "'El Viaje de la Luz' encendió la Navidad a orillas del río Sinú",
+      "medio": "Diario del Sur",
+      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUdkQm1ZWW10SHJmdEVnTE45YzFmWkhCdzIyV0ZMdW1PY05XdEltaFgtVDRlSWhkT3UwTGtiOXFLOFpyLWhwT0oySmVVc2w1WEtDUXBnNTlzcnZkWlU0X0JiTWtmSEVKYXBKM2VmRkJISm5YREdXbFNaN0dEeE1CUm8zM1o3d1A0YWxzeUN5WElBODU1OXZIT3FENTNObENZWUo0bQ?oc=5",
+      "fecha": "2026-12-11T13:40:44.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Ahora sí, Businú en marcha",
+      "medio": "El Meridiano",
+      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YOUs1eTVEZS1RVTg1QzRJbURXekZLaXp4SG9HWWFCai1LcXI0V0lQS2doblVMdzZRb3J3aWFRcmdYSzRnUnoyZDNkVlFqTm5jQm5aOHUtT2NBa3JUTGJsd1EwOG1JaGNlREhKdC1sVE9FM1ctQTZFUVJsRzM?oc=5",
+      "fecha": "2026-12-11T05:36:00.000Z",
+      "auto": true
+    },
     {
       "titulo": "La Carrera San Silvestre de Montería espera reunir a 600 corredores",
       "medio": "ELHERALDO.CO",
@@ -35,6 +98,41 @@
       "medio": "LA RAZÓN.CO",
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNlJ0U1IzRTBDNXFPQ3ZXTlV6RW9HLVAzbzRKQ3ZvNGZHcGMyXzZGc0xraDc2eXY5NTF2d05aRWY2S2kwdERHYmFwSHltNm5nNXZNRndJRUNuT2g4OUdBMlp0ZUNFVkViWjFDc1lhQkRCY1k3VEpCQTdnVnNFR2dXbGVyRGFiWU5VYlRHbzFiLTByVHg0MnV4N0RnN0p6M3lrUWRIVQ?oc=5",
       "fecha": "2026-12-10T21:28:52.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "60 niños, niñas y adolescentes culminan su formación en Cívica Juvenil de la Policía Nacional en Montería",
+      "medio": "Policía Nacional de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHp1WVpublh1VGFBbFd1VFpacHRYUU5OcGo0M0ZZb1M0OXFkajNTQW5kUGhMUU1NZmtXdHVDUXozb0ZFQUwxZFVrbF9fWktwbF9temhCc19EbFlWNURTT18xcGdsM3pqRlY5TGlGbDZ2UXhZMWNpWU9iS0pOMGtpNHotaWhLS1RZdEhWSU1ldWdRLWlydFBxdko5b2tpYmVxTXlOMExjaVptdTdBUngycGlHMXNKam0xTWg5aG81Zw?oc=5",
+      "fecha": "2026-12-10T21:24:31.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Policía Nacional protege los derechos de la niñez con una captura por orden judicial en Montería",
+      "medio": "Policía Nacional de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUY4M3JpWUlQRDIycGxrY1NpMnd6R2hFeHdiU2VqMFZyeUFxd3pCM3ZWUVd3Q25HMFlIU2kzMHBqRzktWmJpYzhQY2FRbHBCWEE2dUFId1d4dUZIX0pOamRKNGdfQnJqWE9neFNPUVJCcGxHcm1ITDdoYURWTVZ1MGpDTTFrXzlMX0RVeU1FSXZWYUxqQVBfYjF6RUhGbjdXU3FOMXhsUUxYbURMaGdXR0xBazNDRWtvcWV1c0k0dUFuSVk?oc=5",
+      "fecha": "2026-12-10T21:20:08.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Policía Nacional reafirma su compromiso con la protección de los derechos humanos y la dignidad de los ciudadanos en Montería",
+      "medio": "Policía Nacional de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTGgtdy1KWXlBU0FrbU1Uc1BZZkhGMVRWSldSLVJ1NWMyVHB4Zl82MnN4YV9lRVhJRzRXNG1IekJWNXVsRzhHdGpKWVNKRHNxelp2Mk5SX2hnNkZyZlVDSklnNnpHbkg4a25DZXE3QXg2MHFyUzV1aFJ0Yk9jRmlPZy1ld2oyVUc2VTVxUWgtb180aG1xZmtRZVhGQllCT2RxZWR2MlFOWDE0cDlxWEJsdjhYejFDUnJWczZPdnl5U3U?oc=5",
+      "fecha": "2026-12-10T21:16:19.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Carabineros de la Policía Nacional protegen a las comunidades y el medio ambiente con patrullajes montados en Montería",
+      "medio": "Policía Nacional de Colombia",
+      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOamNlZEU2amozY2g4VUJNSk9mRHJZMzhFR2doM2FHZU5VczVWc0NjUDVsd2JUeWhFV1VYakw1RUhtd3o5X3BfOWlkb1NhY01mODNoNmRWb0xURW4xS1h2YUxibnh6S1J2YWtnRUJCRGdlZ1MxUUh2dnc5V3NCSmM5SllZcFIwb1pYc2hmRGJ3LVZpSExyNUloY0RrRWMtZnA3Vm5LQW5KVEd1cE93SnlUNnoyTnBwYjRkUExr?oc=5",
+      "fecha": "2026-12-10T21:12:57.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Este viernes entra en marcha el proyecto Businú",
+      "medio": "Howl.Link",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fQ0trS3Eyd051SG1uTmJieExZT3V1eXBldUhnYnBTV1BNTzh0Q0VjOWU1VUdNVDY5OW1n?oc=5",
+      "fecha": "2026-12-10T21:08:43.000Z",
       "auto": true
     },
     {
@@ -952,104 +1050,6 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00VjF4QW1CLWpUOVNMU2FhOHBHSFQ2TnZtQUwyMVVRYnd1cWtEeHRSTHJZdkVFdHhwdFV4cnQ5ZldSZHQ4eVQtNzlXSXBPbkpGa2FjVGNsMXlFclJTRTN1OEQ4dlQzSWFPMlpYTFNhNjRrNXFYOVgzT3ZR?oc=5",
       "fecha": "2026-11-29T20:16:59.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Piden al Gobierno nacional hacer realidad la conexión regional por tren Riohacha-Montería",
-      "medio": "Eluniversal.com.co",
-      "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTjk4UWNJYURaakRCRG1xak1uZEF0UGdhTjF1LU9fUWR6WmsxZlhTbGw4RUhvMjJ2SV9XeGdOLXRCcDY3d0xyU2t5eG43LUNnU2xVTDgyTmhNUS00WFFPT0Z5MEVhR3ZOeUgwaUtnQVVxREstZGI2bWVsNFl6WnRhTXZkeTBuYk9jTGI4WHpsaEpjSlBOTUxFZ0ZVd21ILXFidE1RQlZDclhPaWVna003WWV2WlE0endTT25sem9tWTRzRXNfOE10T0h6NDlqdHoyYTNYYmh4anFzY1Z5Ml9meFdLb2I2UQ?oc=5",
-      "fecha": "2026-11-29T17:14:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "“Montería necesita soluciones, no más excusas”: concejal Nacor Díaz alza su voz contra Afinia",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6YjN4RzduWXlYNThvSGtZODR3NVEtOUhiX0x0MjJySk9lYWh1dG1uRUVkZk12OTNMQ09Md1JwRUVLNThZdGVSSXlzbXR1OExvdEdpZko4X0kwaVkxTmQ3VUx3?oc=5",
-      "fecha": "2026-11-29T16:57:33.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Clima en Montería, Córdoba por horas",
-      "medio": "SpaceRef",
-      "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lNUFkd1NyckRaSmxCbEx5a0phZEk1bzdTcW9qYkNOczAyWWZFdllsTmo3ZmVGNFZwM1FxRG52MkRBd2d6RmVucXNLZUREeUxIMzcwMnQ0dm5BUGVCbGQ1VlIyTHA?oc=5",
-      "fecha": "2026-11-29T10:45:17.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Ejército destruyó dos centros de producción de minería ilegal en el sur de Córdoba",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOFFHMVZ3MkVFTGxxSlJ1TW8xOEN5Y0hOYzBXZ1NGdC1iR19WYTlKeHZrN2FRZGlraUtGbmpNaXg4YThwT0w5b1BWeXptZVRNRjFraWVkXzBxRjZhUGZZakV0d0JFdlROZHktbTE4T1J1RnAxS2tiVEFBNW5aNndjdDBPVGJfX1lDaWpjMGU3NjdkZ0dXSXJJSzhVVV9MVnZ6dzhqQ29oc1dodDdXVjQ5RGtFZ3BLVlJEOUlKM01ZWjRIVzJjaU5CbGhrUWTSAcwBQVVfeXFMTzhRRzFWdzJFRUxscUpSdU1vMThDeWNITmMwV2dTRnQtYkdfVmE5Snh2azdhUWRpa2lLRm5qTWl4OGE4cE9MOW9QVnl6bWVUTUYxa2llZF8wcUY2YVBmWWpFdHdCRXZUTmR5LW0xOE9SdUZwMUtrYlRBQTVuWjZ3Y3QwT1RiX19ZQ2lqYzBlNzY3ZGdHV0lySUs4VVVfTFZ2enc4akNvaHNXaHQ3V1Y0OURrRWdwS1ZSRDlJSjNNWVo0SFcyY2lOQmxoa1Fk?oc=5",
-      "fecha": "2026-11-28T23:54:23.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Comerciantes reportan baja en precios de productos de la canasta familiar cultivados en Córdoba",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNzk4UV9OaHZabU5aVk01ZHFfdFU4LW9BWkVKOHFUanNyYUZiVmNMalQ3Y3ZEUE5RVzRtVVluMDJOeUJqbXhERll1S1MwSTRPcTU0b3ZjeUVPQ2hCMFd3WDJ5NGp0QzhoRFBJQ2FXOXQ0SFp0S3VnQWk1T2Y1RDNHU3kyTWdWaUR0QlZDYWlVX2JGajF6Z2NjV2pKcjZaLTRSYVRReVZaWUlGSGVYRnVxSWY4SXBYQi1pb042aTN4UDl1OEIxWTZ3STlB0gHeAUFVX3lxTFBZOTZBQ3NZYlJPTE9kXzktelVhaE5pSS1nNExUdThzYVZRTmdtQXY0ZHA1YmhfaDRjMW9nb1dBZFJVeTZWTnJBT1l3ckE4Um5FRVVmQVhiVkkwdWxybTVpZXVvTzVWOFltb3JTY29aZllGT2ZrbVhQdmlUX3hQRENHeGxtbXhOOUs3NzBGYTU4Q1Z0MXpBX0I2LU53ZklYaXpsMTRCTXVLeG5mQXJhZ0FRZGVNN3dpUTZnYWlGTzFnVGhFREpNNFBZUzRVN282dUo4X1dLWjBxWGJDLTNmdw?oc=5",
-      "fecha": "2026-11-28T23:21:48.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Capturan en Montería a presunto sicario requerido por concierto para delinquir agravado",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlplU1BmOWlFMjM5UzZSMDdfOHUwTzVsYkc4dURpb2ZtSjdhTzlIeF9TUGJEaXVLN3diRGZobGVsZVlvQ2RBUHNiVWpkS2cxWGFRMjM1N1d2Mk5CVnpweFhjZUVGWGZwY0VaR1JGeGE3b3k5RXNGOFlMQ1dfTzdfRkVJVTIwRDVFVVFsck00eFl0dmhpTWN5dlNWVDZnajRac0JDelg3VmR0WEY1Y09SLTJBVHZMVjE1b0tGbU9mVVBCTGJGekFjMlhKeHVpUQ?oc=5",
-      "fecha": "2026-11-28T23:14:16.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería elige hoy a la reina de las Fiestas del Río entre 26 candidatas, con Jerry Rivera en tarima",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUTNCZEVRTHRoOU1wVm1FT3VLdThtYWw0QV9BaTRVMmlGMFVPZWg3d3o0SFFJR0NVVE9scVRyZEotamV4cGtMOGNaMUh2ZjZSUEVKemtsRjRDZFNjZFJIZTVmMmNjSngtazIxWWFOM21sZUxnMW55M0dVS1d1VVFkenQ1c0p3NjV3a19wRDZGM1A5WmYzVzZYbVlFSXJfODhfV3lhdk1Ua1E2N3Jja0pvZDA3RmVocDFSRm1F?oc=5",
-      "fecha": "2026-11-28T20:53:59.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Gobernador Eduardo Verano impulsa tren que conectaría a Riohacha con Montería",
-      "medio": "Caracol Radio",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcG5PVmtDeDI2U1F1Z29OemozNllxZ3NBV1BGU3h6Vnd3WFNGUjZIZFVwTmhlU3VJVlV1Z2hWa29kWEpzb3FVVW1LTC1SMnZpVm9QTUN3V3ByQU85RE9hSEo5YUJYNlIzeTlIQzlrcVZNWHQxZ1JKbVV6SEZubEFLTkJTNHExRkJOa2dPbVFIYVB4Nk15SVA2dW9aU2lIV1d4MHV1VXRES0FlSUZueHN5WFRn0gHGAUFVX3lxTE8ySHk4dnV0NGVYUEs1ckpMUVFOZnY4UWQtZmMwbDgycWN1dWsxMVNaT01pZzZldktLcnY0emNCM1NVQ2NYdW9JQzY0cmRlRGNXeEt3N2djY2hWQ051MzRXc0d3emJNRk9KOGZLMENyVGVxWkFzRkx3eXlaVzZSUWJ4QlpjNVR1MjM2VFBCR2d0Z3o5LWhKc2tlNVlvM0ZyNWNXVVdzY05pZUJlS2hvWjdncGVsZXdTeWw0ZlU3NHA5SWs5Ujh0dw?oc=5",
-      "fecha": "2026-11-28T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Fiestas del Río iniciaron en Montería con 26 candidatas y un homenaje a la resiliencia tras las inundaciones",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZm45b3d2U2kwV3lVc08wcUVGX0Z6ZUtiQXZJeVo3SWVQVkpNOTVSMzFERzVET3FOQTVuMTdNcFVjSkJyeHBWQ3l6M2FLYTMtdTJCelczSTNsOFMtUXdzZEFzZTZJRVRvQ1MtdENYZXJ4ODdqT0w3YnZmMXE4anJGejJnVnNNeE1vcFZHTU03dU83X1dmaDZraThXZWN0OXhJVkpDa3FVc2VnaWRVdENWcTgxUWpNaG1nWUlrX05haGc1X3M2YmZR?oc=5",
-      "fecha": "2026-11-28T08:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Estudiante de la Universidad de Córdoba murió en accidente de tránsito tras caer a un canal de aguas residuales: otros alumnos resultaron heridos",
-      "medio": "El Tiempo",
-      "enlace": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZGdCQW4xYjRSaEkzT2RIVHJFS2lSUXNWenBUX2tyQ2NEaUVGM1lyRUdUVXhBLUFkaTl3QV9nWDBJbzdoTm14VDVscFdvVnVnMjhNQlBYY2xuSklKNlFhX3FHakcxd2o0VExsSWRZUXJ3dHJ1RjJCVGpueFRPWWNROFBXRHVfRG9jck4xY0RJaUx2NEpackhpRG5oRzdXV0dNQ1Bza3Y2V1BNcmNwanRTc1lXU1FUQzBRMXVBWWVlY3J6dUpXMG5RTm8yQzZ6d3NKNzVobWYxY0RtMk9adVE3VVNSOHo5LWhTdnJXWXo2dWdKQV93cHNFYzdhYUhBT3NqYzIyUGhtcU9uTFhZcTFBeUtVZVd4aXRTdnJXWVBXaWJTd0hmQWF1c9IBrgJBVV95cUxNUWNGVHUwbkZDQjlSbl9SWTh5N2RCcURLWS11T0xlYXA5Y0Y2Qm92Y0N0bmtNeUE2Mk1LUVNqRWVMWUxJZGZ0bjJkcTZUWmphRElNS3QyX3BNRHNzRDFBVktGbEthVlZwNk1VaW9pSjZDeUJTNHFWTTRVSGo2eW9ZZXduYTRZcWZDenBZS2tiYTlnaTlIVUpnM1IyeE9TSnZZV3BJdVhIUnliYUtmQjNZdUZaZnJqS3NwZ3hpemk2cGJLMnFuaWU2UWVBcFFCenUzSGxkSE91bFgyZHRvbXdNMWRFOEhwWXN5NUlZay02N2FrNlNveXZaS1VMQXRDMFZla2xyWlNkX2pOaTdqMGQxb0tGWWh0Z2FVMEdfQnhsVF9XS2pKbDczNC1qWnlNQQ?oc=5",
-      "fecha": "2026-11-28T05:27:17.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Tren del Caribe busca conectar a Riohacha con Montería y avanza la búsqueda de recursos para sus estudios",
-      "medio": "LaVibrante.Com",
-      "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVmg1b25PNG5BbVl1dnpldE1jNmRvLVJHRGktYmNEOEI0b2E2ZXM0WERUQWV3dEg3Mlg5TGNXVnhUd1pqWTZYcGp0TktFMTdvcU5yYXRHaHQzdU8wd1RNWmhucHlaQzhtd2RIbl9IOV9mQVVJWlhoMjZCTHlNaVlrS3NCZ1ZVYmFRQUhXTFBnOVYzNmdnM0RzWWVzQ3J1WThIaWs3VVVHdm1vT0hDNnF4Vk5mNVhiYmRkeHFBR0JjLWU4Wjc5SGJpNA?oc=5",
-      "fecha": "2026-11-28T05:04:03.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Afinia anuncia inversiones para reforzar la subestación Río Sinú ante el aumento del consumo de energía en Montería",
-      "medio": "río noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc3d0M2txb3R5R0J0MGNCdVNqNkMxS1VCbXl6d2ZtQjBvd2tDTFBiWTZqSHlJMlc1NS1PNTZSNEhHckpGMldaUjRjTjB1c2xjTzRUMXdJOGFBTEJVb2R4NWczUUVsbXNGS1dMenlSYWdGS01TVVN1QWtDZ3lSZXpNdWIwVE9zTWVQSS16aUdlV3BPeHI2WGxRMXhuRkowTGd3TFNQOHhDSGVTTVZoUTZuYlFZSjRBNGFzRzNlT21pZHVpOHpNVW9Vazl3TXZqSWlDaGZ3cWZB0gHbAUFVX3lxTFB2YjlpczlHNjNNUjFNN1BVQkJvUzVUaGdER3VXcXEycFowOFhvVHFlVnVBY3doN2dIRFJGWndVblhsM3ZXczIxRkZ2TGZNaG53RmRRQlJmdy02dFhSdWttUC1RX2MwTmdfdW1FT2lfdHVjSlpUQXZ2dm1OZXZUUF90WEoyTWhhbTFIQ3hYaGpFZ0FfV2FwNkltSEZkSzJ6d1pnejdhNDlBMDFLQWZPeG13bnBoLUpqSWFhUDdWdnB6dUszSHVsSVp2OEYxT1N1c2k1SERJRllmWkwwQQ?oc=5",
-      "fecha": "2026-11-28T03:34:09.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería ardió con sensación térmica de 45 grados",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ic29hZXk1Z3lQeDVVdnlTMGFJc2xmZk4zc3JoUE00OEpGMVZvcXpYYm43ZzZGV29sVlh4U0t3ZjVwSER1SjFmejlLcklYUzNjdTJNOEZuVEdyTjBuTXIxekNNY0gtdTZ4Y200aThCYWlSTlhxd1FkcQ?oc=5",
-      "fecha": "2026-11-28T00:06:31.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Reacción oportuna de la Policía de Montería permitió capturar a un hombre armado",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMUVoaEtxN3dMS3NUUWhYWEMzNmFnc3pWMjM2Zi1EUEItajVjLXEzU19GQkgtM2Y5X0dBQU9KMjEzeGw2VkNEbFJDc1NZNm90OVJiQ3MtUDgzSjJlZ1J6OV9mWGJCTENPLTE4RlhRWWdZNW4zZEs3Nm9EU0ZWQXN2Q2U4SzZSMUFxNlFoc0owWklQcHVZMHJYbFQ4ZlBQZG45R1ZCS3JmUUNHdHdnY1pSTkdBU3paNXpuSjBsSmVOcXNhbXdW?oc=5",
-      "fecha": "2026-11-27T23:09:19.000Z",
       "auto": true
     }
   ]
