@@ -1,7 +1,84 @@
 {
-  "revisado": "2026-12-13T03:15:37.345Z",
-  "actualizado": "2026-12-13T03:15:37.345Z",
+  "revisado": "2026-12-13T18:22:58.949Z",
+  "actualizado": "2026-12-13T18:22:58.949Z",
   "noticias": [
+    {
+      "titulo": "Estudiantes de Montería vivieron la emoción del fútbol en España",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTUlWSWNERm9vT3oyWXJSVzRsWlBLdmhfeG1rOGkydndUR3I1YURRZlZIVDVWSjFrQk1lLUZOUUdhNjctMmo0YTF6TE5qWE9NVl9ESnlqZzhCVkVmTVI4SGd5Zk1adUo4X0U1ODRFWnpiRnlKRXlGTXJJMDFtVUxMSXBFYUxqeEZoeHVWT0YwYnBzWkRaQS1Jb3gzSGJva0RSZGJDS0RBY2xoQWxaTXNv?oc=5",
+      "fecha": "2026-12-13T17:49:31.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Businú no es de un gobierno”: alcalde de Montería tras mensaje del expresidente Gustavo Petro",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaXpEc1UwcXJuVjFtVUtCVUJnd3lLeUVvTko1X2F5cnVmajl3T3VSM3pBOG5Fc1RuNWpqRV9FUUtJeks1a1BMV0Y2Qk1JYnpQaHVZS09VUXM5bDdZTGEtVFMzSVYtTWdseDhMcmczM0ZvdDlQTVBJbnAwd2hGVFYyZWo5Y3JSWk9aVmw4dXdRVDFUQWJTRW84VTdTYXUzcjNBcEptbHBZbTl6YnV6QjRuXzVVQjRrWGVCSFZJVngwZ24wM0ZXcXBISmhoSldZUTRWei1UMzF5ZXjSAdgBQVVfeXFMTml6RHNVMHFyblYxbVVLQlVCZ3d5S3lFb05KNV9heXJ1Zmo5d091UjN6QThuRXNUbjVqakVfRVFLSXpLNWtQTFdGNkJNSWJ6UGh1WUtPVVFzOWw3WUxhLVRTM0lWLU1nbHg4THJnMzNGb3Q5UE1QSW5wMHdoRlRWMmVqOWNyUlpPWlZsOHV3UVQxVEFiU0VvOFU3U2F1M3IzQXBKbWxwWW05emJ1ekI0bl81VUI0a1hlQkhWSVZ4MGduMDNGV3FwSEpoaEpXWVE0VnotVDMxeWV4?oc=5",
+      "fecha": "2026-12-13T17:00:21.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Mejores bachilleres de Montería vieron en España el 2-2 entre Atlético de Madrid y Valencia",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUVsSWxMclJVY2hyT2JiaXJ0TW5rbzRvZHRvcFhvOExuanIwNlU5VmEyVmkwZmducXNuWWRSeE9hTlVpbHA5R3RiVDZjYmRDRGRheFl4SnVfTjY2dzlOSTRxVUxGTm56cXQ1dEFpMnlUbTBCYjRKaHZqTTNOOWhudXo1b0NtVXhVY21lVnhIZkMxeExzT1U1cElhVWRaSks1T0d3LWJxU3NOVTFfNjNzbA?oc=5",
+      "fecha": "2026-12-13T16:24:29.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“A quien debería darle pena es a Usted, que no le dejó ninguna gran obra a Montería en su administración”: Marcos Daniel a Petro",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeFg5V1ZqTzVha2JyVC15UmxZNk1BaVFjNEllNnVfLWttOUxYNUNfdXFKMllzTVNFcmJhc2NsMGZndDcyTTVTQ1d0QUQ0VjNkMkNCbnp1cGRyRkdPb3lzMHduTlVHSnlXX0VkTHZzbm5QajF4U3FmY1lSSHpNbVRKZVFHMEQ4VmVMaUt2cXl4SkpzbUU3b3RNSXZqNlRhdGpEeE1UMVlCZVBpVDRHbUNSSnJUb1d6YjRKc3NvRG4xWkZJVkZIR2J4a1VhMU5Gc0h4cXNCNXZsM0dseGxF?oc=5",
+      "fecha": "2026-12-13T14:31:11.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“A quien debería darle pena es a Usted”: Pineda le reprocha a Petro que no le dejó obras a Montería y ahora se atribuye Businú",
+      "medio": "larazon.co",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNHlfdFFjZm45MzdPY2d6b1pBMldBUGVqNHFsYWVpeUhLRzB3ZDBKNjlhYTYyaGpzb0dNMXpBdWhlTVhYdndCeFQ2X2V5bDdtdFQzWW40djlKNEdsUDVEQi1kblNaenpWMmdBenB6RmpreEduQi1sT1VBUUtZTUZGRVNVcmplVTlXQ3N6LTFIUzN4SmlXcXRyTjhvQWxSWnVXRnEwbUdDWmhCalVvb0F4UWRCT3hYazhpeEU5M2U3cGJBZEd5UzFjT3g3Q2hrOGhwSzVZaVZJWFdwaTA?oc=5",
+      "fecha": "2026-12-13T14:31:11.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "«Businú no pertenece a una sola administración. Pertenece a Montería y a todos los que contribuyeron»: Hugo Kerguelén a Petro",
+      "medio": "río noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOc3lTZTduQWpCRHdsVzl3TnBubFlOUWpLUzh5OVMzNk5JeDB2VHlWeTdpSEFtemotYUtsdjZ1LW1RSkNiQ2pDRTQyeVF4R2ZxdVJsRXpFanRRTGJQdExyYUtUMC1Wd2hSa1A4TExEeHh5ajlwbGRQUmQ3S0RmTEU4SWp4d2JEVEZJMjNzV3JaM1ZKbFFQbVRwOUVhNExObEIzRjFzRjFZZU5EUDBmU3VPN0JrQk1wNGRseDZfV3VCT2xxRWVDT194bkNLaGhCZ1VpdVViOU9QRFppWl9hZk54LVdBc9IB4wFBVV95cUxOc3lTZTduQWpCRHdsVzl3TnBubFlOUWpLUzh5OVMzNk5JeDB2VHlWeTdpSEFtemotYUtsdjZ1LW1RSkNiQ2pDRTQyeVF4R2ZxdVJsRXpFanRRTGJQdExyYUtUMC1Wd2hSa1A4TExEeHh5ajlwbGRQUmQ3S0RmTEU4SWp4d2JEVEZJMjNzV3JaM1ZKbFFQbVRwOUVhNExObEIzRjFzRjFZZU5EUDBmU3VPN0JrQk1wNGRseDZfV3VCT2xxRWVDT194bkNLaGhCZ1VpdVViOU9QRFppWl9hZk54LVdBcw?oc=5",
+      "fecha": "2026-12-13T14:23:23.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Al César lo que es del César”: Hugo Kerguelén responde a Petro por financiación de Businú",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DTUc3MjNaR25DRUplbGxvQXVJdkMyTkNxQmE3X05Ib3FjNEV1UWZ0aHdHelFUNTB1NjNNZThHekV6NElLR0RIcmkyNUtLOFZRWFhCZ1lVeG5wenZReHkwdENn?oc=5",
+      "fecha": "2026-12-13T13:51:08.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Al César lo que es del César”: Kerguelén responde a Petro; Montería pagó con plata propia los $9.000 millones de los barcos de Businú",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcHROM1R0dmhYam44LTJxZDFrUC1fWUFhUzBnNUwyLVBvNXpySkk1SVU0Y1RqVzlXeU9zbEthZE9rdk94eTRrRkxmWUpVVjNlU3BfdmdSNEZ3Uy0xRGhTdG1pbTQ5TGJkNWUyOHNVbWhtdW1LWFJpRlk2b1dBdS1hMTNSSjhacEtxNjN4T19reVFTUThob1p3UkF2VV8tczdZaE96MEkwaDZTQ2hwNm5VNWptVC1LT1hOclRaSHNkdU0xSC1QWl9tU0dKOUpCRWU4M0ZWZnlCWEJ6WlZ1cC1ibmJtMA?oc=5",
+      "fecha": "2026-12-13T13:32:08.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Alcalde de Montería desmintió a Petro sobre inversiones en Businú: presentó fechas y contratos",
+      "medio": "El Meridiano",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVWlJUFVNZkZNSTlrdUJUdjJFaWZyVEZMR0RDVE9JeW8xamNYczZVbmlVbTd4UUlNRTlPeFBwaDkyTXVIVDZXeWEweG84Szl0dm5OQTlobmRzZzFRc29JSzM1cXh5bUozZ3NsTl9neXpCLXFxdGRXb2luQnp3MmpPeHJSV0ZpcWpxYlFBNEF1Tlg4dnhuOFBFVkkxdXJzZnRvUVZROE9EM2lEeEo2THdxSDR2SDM2MTNLa0IydUhjRTBObFFqc19pVUl0MFRWRzV4TWdkLTN1NA?oc=5",
+      "fecha": "2026-12-13T13:23:59.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Yanilis Romero, docente de Montería, es finalista del Global Teacher Prize 2027 por su innovadora metodología educativa",
+      "medio": "Pulzo",
+      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObkRZMHRiUFZLTnhzZkx0ZkIyenB0ck1EbU1zdjhWVlNkRzlHUEdlQWVWRnlCQVRuaW40b2dqWVJTVG8zWld0UklYYjFCQjBYRXVKTy01OHZYM053U3AtSlFEeUVrejEzZlRRVEM0RWVXdzduSjktWmVVX2NfWVdBM3JHa3ZVeFh5SXF1NV9xbGZzZHNZQk9NbllLV245b1pIdDY1aFlVMERxUV91UktIamZReFNmeTVYMGctNXVYZDhCTURw0gHKAUFVX3lxTE1FaDVGOGdZRFFHb0U1aGFkTF9MZENiTW9WRm1sdjVVR3htQ1F4UXVzZnNJNTI4MHpmZnZ6Y1FYc2ozbTUxN3dDMDNlbzctVG90Rk96bWIxZHFnbGhDOFU0WVFKY1ZfNloxNzZXSFZYRERENjVfWkktcFZha25EOG9rVjFjelIwa2d1dG9kcVVyZG1fbEVxMHctY2FMbDU1dzM3ZEFNdGdrZFlsUloybFlDaWlPZkZhRXA2MzVLaG9rN2pGcnhRMlZpM2c?oc=5",
+      "fecha": "2026-12-13T11:26:27.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería lanza el primer transporte público fluvial de Colombia con las embarcaciones de Businú",
+      "medio": "La Linterna Azul",
+      "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT21FblFsNkp3eVozZ0dNOEM1N2wwOFc1RTlwdUl0UjdId0NfUV9ZcktsN0VDMzVWTWNmaWdPb0Z4Rjl4V004S21RZG13TVF6SW1FRlBneldEc0piM2dCSVlkM2RKOUFiNEFyVWVVZTgxQ1I5Si16MklHNXlMR2V6d2g3Z0k5c2xxVUpvVUdySHdYUGxSb2xhOEFwRWljWlNwcVhSek9DQ1JaUlU?oc=5",
+      "fecha": "2026-12-13T05:04:27.000Z",
+      "auto": true
+    },
     {
       "titulo": "Sigue aumentando la cifra de quemados por pólvora en Córdoba: autoridades reportan siete casos",
       "medio": "Caracol Radio",
@@ -21,6 +98,13 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rVE41VzBpMTlOZjZVa1c4aTBJUHZLZjFiNEkwQUZqS0gzU01HNGJnRDVIb3o5N05fTkI4WkFmRGNBYXF6eExlNWZaMjF0Tk44SjlrWUVuNlRKS0I0eXZV?oc=5",
       "fecha": "2026-12-13T01:02:31.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Montería inaugura Businú, el primer sistema de transporte pú",
+      "medio": "diariodelsur.com.co",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQm1TeWxTd0tnUDFtRFlpMW0wd1ByV3JOdW90dmZ6d1pObkZxWWdkN1BVTTIyMk5NRmtFQ281dE1EWXZnVjR1V1RRNWJ1OWtBaG01SV9RcGVGa29heUEzSVE1V3ZCdDlmd2JDM0E3X1hoOHI3TS14MFBUN2tmdzVjWnpnUG5hb2VVVVJRQU1MRVRoTzhqLUV1ei1kd3pnclFodmowNDZ4eW5iWVZrS1VhR3RVY3pJZFd5?oc=5",
+      "fecha": "2026-12-13T00:50:35.000Z",
       "auto": true
     },
     {
@@ -966,90 +1050,6 @@
       "medio": "LA RAZÓN.CO",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTItbmZKckxudGlrQU01M3BXS3VmZmgtbXBYNGszTlJXRHc2SGtRcDg4QlBZNDk3ejBXNUt3Z3pLWklyRWRnOUlHVXdkSHBxcWs1TVJ4eVQ1aGVwc2trdWpOWlBvbU9jUFVEQmVsRXRuUGNzS2V3UmhHRXhvSmJZdlByZ3lHZkVvXy13X1VFb0dGUUQ0MTZTbnNIbGxkc0xoVUc4ZDVFZDVnTVljWVJ0d0YwLVluek5VekZFWDNmN0hDdw?oc=5",
       "fecha": "2026-12-04T23:12:08.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Fontur y la Alcaldía de Montería invertirán $27.211 millones en el Mercado de los Cuatro Patios",
-      "medio": "LaVibrante.Com",
-      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWVvcmVDNjlhTmdnOERCUXJKaFg5bVdvWG9GaWEwNEdMSFU5cW9hRWVQWnJZTDFDcVd5bjJFNHlMZVNmOTlWZzVtMmpGY2tDcDVXek1MZV84dnVETjFtWkI3cEdzSHFCcGZIbjBESUNqMGdCdUpCN0JQWlBiZVlid0VLZFV3OHdPQjByODhwa3ZtdkN5T2RJR2I1ME9ESUxSTkpEWFlXM1FuUU43dzdIRHR3T0xtNWdvVWc?oc=5",
-      "fecha": "2026-12-04T23:07:28.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Autoridades articulan el Plan de Seguridad Navidad y Fin de Año 2026 en Montería",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnRoX1NQdnItUlFVa0V4emk3WmhDaFBnVjZIZWlMbEpRNlVNTlZXMUpYakN2ZEMyU2Y1RXZ4R0NJYzdSbVJSNm9TSjl6ZHpNV0R0VjlCYjR2b00zcm9Da0Myc2RqUnFBb0tJbjFIQy1nRGZYZDdhOGlWRDNsMEVBdFd0RS14dm5HSGwtanVNaG8yUFhLRmV1S3ByeHlGS3NMT3BBMW5KZGlZcG5MbU9SU1VkRVN5aVU4QW95UDVnWU9QWjlk?oc=5",
-      "fecha": "2026-12-04T21:44:05.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡MONTERÍA SE VISTE DE NAVIDAD! Este lunes se encenderán las luces a orillas del río Sinú",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ENjVLS2dFTmR0aS05a1EtREJqWWw1UkJBVi1ieTQtanFHVWF3WlY2RlVBaW5kRHFWaEZLMDFPcGFfWVB4ODZ0S2JNZjFMcC1pczd0TjFtVEJhQ2w1SFdma05ZT0JaMzdmLWlCRnpkeTFVQQ?oc=5",
-      "fecha": "2026-12-04T20:56:10.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería hará su encendido navideño este lunes 7 de diciembre a orillas del Sinú",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNno5RVZfV0ZTODZ6Tm1jS1JaN19Ia21TX1lqaVhNbWNrSkRvSC1YZ3A3U2FaNkhMMmZXVmFHQXJOejJDZmpYMERJTkdab1JuWnJCcTl5MGhoMFFzbXd2TFByZjhQMlJIcEZlVW9BcHkwSU10X2lWZUl2SFh1RU15U1N3ZlkyY1NUWTd6QmhkMm5wUFg3Ti1uWS1XbW04VnZfRnc?oc=5",
-      "fecha": "2026-12-04T20:20:20.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡De Montería a Europa! Alcaldía revela cuánto dinero se ha recaudado para llevar a los mejores estudiantes a Madrid y Roma",
-      "medio": "río noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNejFRZ1lZYnFselhFWDdtVllpOHFneFkwa0ZoSmg3c0NqWUVZZ2NIZ0VERDB1MHlZTzF4cFpZbDItMzg2V0Nqbi1DcC1WVUc5YkE2MHRmX2pWVlZkY0h6VEJ3cjZMeUlzaEp5ZDd2YVgtaWdxOEtnRGt3c2JiN1hlY3gtT3FtajlOUUt5TGtkNzgtZlgxSUx2S1dha0dDS0pTc2M4Wi1UdnRyd1V3UnBtMHltczJIdzIxRWtQT0xUcmpvSTk5TXhsRm5vaXdIYlZMNzlSdTVzMmR1QjRX0gHiAUFVX3lxTE1jUjEwNkFSMHItcTRJem1CRG5NMWRuanNDNlVtU1lUZWpVc2ZGWmgyQkJqbHNYbUl0UDc4Ym53c2QxQlBkWjBHb1pXTXVyTEJ0cWMyd290ejZMWFE0NHhJdE4tVVRTUF9teTJsNjVyM2k1UGxpRDNNc3RiUFE4RnFzTWZWQks1VnBDSERuaUN0aTROU19jTVpfOWl3TGxMSEhadVNLazFCb1h6MU9jWWIxV1FZUHM2NWhadklMVWpEQUxPRHZPcXk3bTQ1WXpMeEtmeVZ6d09FamFhSGpnUEVrckE?oc=5",
-      "fecha": "2026-12-04T20:07:53.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "¡BLINDAN LA NAVIDAD! Montería reforzará la seguridad durante las festividades de fin de año",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Va1FHWnlDMUVERTlKeUtINTJkN0FPMW4tR05QV3U2YzBYdjdTdWs3QzZ3b2hNdThCNGZxM3NvOW9LTm9LSDNtNG5vUWFEM09qTDBUOXNybWtSdWRnLUhJQ0UwMA?oc=5",
-      "fecha": "2026-12-04T16:35:46.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "La Policía Metropolitana de Montería lanza el Plan Navidad 2026 para proteger la vida, fortalecer la seguridad y garantizar la convivencia",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPX3pFV2FjUW9NRVdSVXFObFlUVHFfaHdNMEFmem9TTDFBV1BnU2dGNmZhNVk0ZF9ZWHQwZGdseGs1c0thbEtrSXdIbTNWR1lRM0kzNWZWRHQxczFJeUZUaXVJQ05UN2I0OWg4NWlTc0NJdHlUbVUxQXRMLUpocmJKMEp4akJ5NDd4aTJjZU9IUlpzV3JPaEZQTUdNcTRYMUhXX3NFT1BSbDc2OVBIMDloN2p2X3FBUHpvalFjZ05KbWJReENSb21BZFVqaTN2YmJMdGJQV09zeXJiU09xcHRWZk5vMGpuYWQtUlJsWktEVk9kdmVXUlk4VDJVeVlsb1dnTG5JYW9FN0xZdkNpVDVYNQ?oc=5",
-      "fecha": "2026-12-04T15:17:18.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcalde Hugo Kerguelén y Gestora Social Diana Sierra invitan a las familias monterianas al encendido de la Navidad a orillas del Sinú",
-      "medio": "Alcaldía de Montería",
-      "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTGM5MDEyWDFFQkNfNm5OX0RScGVpTE5hdjZFV2liTXJ6d2lEeGV5Y0hhQURRb21yb2VERS00cmNialFaLXNkUDdfdmNueWo3a0Y0ZzY3blpBZUF2ekdqbk5NN1JDVGwzUGwxbXRYbE9nSkhqVlRQNW1INnJIRUFHV2VvenR0SWI4MERKdkxQS1l0NUhWQXRROHZTMEVmNjA4VTdxa2NXTTJad3JuRG9CcGJoQzV1NFEwNG1wWUh5T2FNY2F1YVdYb2FYZmFHUFhoZzg2TTdpaG1OMXVZUTV0MHpNc1EyazJubHNxeUc1a3N4eEl4ZFZqY1JwbDlIY1RnMEpYWXRZQjJNSFM1THc?oc=5",
-      "fecha": "2026-12-04T05:00:00.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Advierten sobre los bajos niveles en el río Sinú",
-      "medio": "regioncaribe.org",
-      "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcE9YRWx3eEFmMWdMZDhCdk15elpNbEJ5UXB4b3h0WS1adk1KZUc3RE0xUE5BNU9HUUo1ajRjWHRjQ1h0dF9rOS1mT04wMjU1Vy1qSGxXSHhTNWxxWVRLT0Z1RUZzQU5KV2o3Q1J4YTlyY3hYZXo3amJnYjJhVF9JOElMeHdRZ1VBaHFGUE55R2g5S0NNZXZn?oc=5",
-      "fecha": "2026-12-04T03:51:59.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Desde Montería, el ministro Cancino rindió cuentas de 100 días de gestión en justicia",
-      "medio": "Ministerio de Justicia y del Derecho",
-      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSGlYWGJCVEpuVUxDVWdMYllqSGJ5QlVFVmF3RWtFZjJfTnF3ektfSG4tTTl1V1dqYVY3U3pOWjBRTFJWRDg4NmVpT09sUXJsa1pnbXRjRDBnclNLcWtWNmxCWVhrMTNYVjZqbndZWGRIRWlNZW1FakMxM1haamhSU1ctMDdsTzB2eVlNeGtDQ09yWmxRbkItRnU0T2RvdFFuT2lZMDlQZ3pwTWljWHJtZHZzekNCV2RxbTRDb0NGcnpNRXdzckdFYjU1YzdwMEloR1lHdFNqQQ?oc=5",
-      "fecha": "2026-12-03T23:58:56.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería Despierta: comercios abrirán más temprano durante la temporada navideña",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanB3WU0xZXhFNE4zVlpINnF6bmZLelpfamY4UlU0UzdFZXF2Vnh3OEdDdEFna1Nlamt6eXotNFpVU0VfZlk0cjhKVWNiZEg1Z2dveHJscGtweEFjeC1aMDdTblc3THpfMy1IOXp0MVIzSFFZUTNPRy05N3R0Zm5tdXFKNzBzNkVvX2h2VU84YmpvTVhzQ0MzOFp2VUhILWF2?oc=5",
-      "fecha": "2026-12-03T21:22:55.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Fenalco proyecta un crecimiento del 7 % en las ventas navideñas de Montería",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaUdjX0NGSUQ4U2RtQUFjZzlaZTdQQjJWc21IcGpkQnM5RjVLQ2RKRDFMZUMxTnlybjdoWS13TkhxSTRFdzdzN3FVaG5KNWZHV1N6QjlqZ1p1ZGdKajViNGRxR3dPOFVDMmJTVDMwY2JGZE5TbTFDZHhwRU5zNWtZQ1NxT2xURFUwR3h0SjhjRXJGWUs0NFNpTQ?oc=5",
-      "fecha": "2026-12-03T20:51:04.000Z",
       "auto": true
     }
   ]
