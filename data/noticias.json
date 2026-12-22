@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-22T01:19:36.546Z",
-  "actualizado": "2026-12-22T01:19:36.546Z",
+  "revisado": "2026-12-22T07:55:43.548Z",
+  "actualizado": "2026-12-22T07:55:43.548Z",
   "noticias": [
+    {
+      "titulo": "Córdoba registra 13 lesionados por pólvora en diciembre: tres son menores, entre ellos una niña de 6 años",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSHhVWkZIWmRIRldWdU9vbTV6N0RpeDM2cXRPTU9rWDlSNlVvY3hhMjVhQUJvNHJWalNCMGE0T2RLa0ZTcjNwTnhrdDN4VkhRSmtQTmt0VERnRjdfSFA2N2VBMlBFMDJhR1lxaGZWcTRodXFTT1pRckZsSVRwNE52dTg3cnhMSzg0SXVEcC1SVGJUVks0dC1EbXdnYVRXb0w0UVlVTVNlajRnRjlIV3o1aWp6eHo3cHkta2prdmRjRUM?oc=5",
+      "fecha": "2026-12-22T00:36:03.000Z",
+      "auto": true
+    },
     {
       "titulo": "Director del Dapre, Carlos Andrés Ríos, se posesionó como gobernador ad hoc de Córdoba",
       "medio": "Caracol Radio",
@@ -21,6 +28,13 @@
       "medio": "Chica Noticias",
       "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lWXZIQ3ZnUW83akhqUXFMUlRZQV9QSXMtc1MxNVdaRXphUEpRNmNOZlk5eUEyb2lxVjdYWlN3STJuWFZtWlFXMVZPbWRJT1d4N3Njb2ZSWWEwb0s1SlNCWFFucWg3ZGJWQzh1OG1YUkR5OVB3?oc=5",
       "fecha": "2026-12-21T21:33:52.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "¡LA NAVIDAD LLEGA A LOS BARRIOS! Esta es la ruta de la Parada Navideña de la Cámara de Comercio en Córdoba",
+      "medio": "Chica Noticias",
+      "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMHZWQ1FKVW9EV01VVnJDd2dUeFc5aFF0QXYzdVUxWTRZQUZYdnU3ZWhFUjYtT0lpMXZqUWxaNWtTWG1ZdjFCSDVBLUNmekYwVlhzbDZfOWhmdkJqZUpwRXBua0EybDd1MHdRTU4zckNHVDVf?oc=5",
+      "fecha": "2026-12-21T19:59:17.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "Revista Semana",
       "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZ1h4OFpNdkViVjJ2NVI0QWZ4X3ZxV3NWSG45N2VjSHlBX3hrOVJwVmxfTzFLcXBvWGUwSHpLa2hOWHhtTGR6UTY0b01BbHNnd3RBX1ZPQ3BCR0dsWVlqVExLZ0JWbGgtLWFFZTR2bW1hajBJMGV5bVF4dVU4ZWotN20zelNmNzdWLUlFeFpDNi1pUS1TUEEtR0dudmdaQ296b096RjgwZHNzNk80R2MydXFEZ041cVo2SmhoWmcweHkzS3p3X0Yta1F6bG1tYk9WYk80LVVBMDdqYmd5OS1EeG5GR3k?oc=5",
       "fecha": "2026-12-12T14:24:15.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Marcos Daniel Pineda celebró el inicio de operaciones del Businú",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yUGZWT2hzR1Z1TXdRYmFYTnhDeVBuR3otX0ZKcUpvN0dCUDNhQUpKaXY2V1N3UnYxLUxjS29GSlJZajkwajFRNVdhcHp4Q2ktOE1Pb2ttZ1NMWUROcTNSTHd2Rll5NVJFa0cxSGZUSVhtbTZFVUZPMQ?oc=5",
-      "fecha": "2026-12-12T14:02:26.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Businú entró en operación; acceso será gratuito por cinco meses - GS NOTICIAS.COM",
-      "medio": "Howl.Link",
-      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0QXBRZVdBVDllcTBJWm1ESmdEZlBDSEhrLUJoUXNUVWE3VmFFR0dVcXhkMG1zXzFtbDJ3?oc=5",
-      "fecha": "2026-12-12T13:41:59.000Z",
       "auto": true
     }
   ]
