@@ -1,7 +1,14 @@
 {
-  "revisado": "2026-12-25T08:54:30.572Z",
-  "actualizado": "2026-12-25T08:54:30.572Z",
+  "revisado": "2026-12-25T16:29:09.793Z",
+  "actualizado": "2026-12-25T16:29:09.793Z",
   "noticias": [
+    {
+      "titulo": "La Policía de Córdoba lleva alegría y esperanza a los niños más vulnerables de Montería",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPajNhaURSemlWSkczNkFJOVlJQTJ6dmdWeEEyUWJZTVZIS0J4MDUxeXpTblFhQkR1SlZadnVqTHJUT1RsS2lQSGxMalAtVWhKVXpqdTUwaXFUZFdtUk5pTGVLMVZ2ZTRJcmJXQ0V3ZEdCdHhqXzZRTnlDQm11VUxqVG8xWE9Ha3RsSnZTLXFxcGRrMWk2TDBOdmRLZ3dHVDZOOTdTSkQ2VlFsUWpPaXZRTTI5eVhDbXUzX3pqbHRaS212RTRGZU1DYmc3Vm1md9IB6AFBVV95cUxQWDU0dHllVktGeXRuamwzdXR3Z3hGSHRpWGpmWmtObDcwOUYxWlN3OW50MTY0NVQyQWVFeU8xT0hVakc5cjZuWENZS2pPV1UxVWliY1RmUkZuLWY0ckx0N2VNOVAyX25rczVDWDlYUTFUOUxOdDFRbFZYUEJ2aUx3NHhQV0h6akpQQ3kydFdaQmdpaDRfSlBYQi1ObDFrR0Rmck13endqcXphTzZlb3BQNkVTcUNDZ2otLUo1S3NXaTNVSzNsUWRzT3VocFZjZkI2SmtCYXpuZXFyVDh0cVlNVHVrdlRneVFK?oc=5",
+      "fecha": "2026-12-25T13:18:43.000Z",
+      "auto": true
+    },
     {
       "titulo": "Cámara de Comercio de Montería cierra 2026 con más empresas nuevas y grandes eventos",
       "medio": "El Meridiano",
@@ -21,6 +28,13 @@
       "medio": "Las2orillas",
       "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWExkMVUxODBhbk4tdmJHOWZPYnltWElsX3dTcWNySTY5b1d0Zkh0LW44QkVCY3d1ZGxuWU01YXJLamx1QTNTSUs1bUFkM3JBZ0EyWTVpV3hLcTJHaXhoajlpZzg5bnp4dXRZbk1WQms4SV9adHh6eFNZNkZRN3E3NlFmMEk1N2gxY09lYXRpYXl1SjFKNE5QLVBtbVVBU2lldUUxLWk2NXJzdFlL?oc=5",
       "fecha": "2026-12-24T20:58:09.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Joven que iba de pasajera muere en choque de dos motos en El Dorado, Montería",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN3RHUFo3N3hEQUtnRWhEbUFPLTFjODQ2eUNIbVJVXzJLZGVLUzFfTnVTUzdHYVNlS2E0Uk5rcUpSbDFHVjlzRGd0eUoxOElhOVBKUi1XZHNzRS1IaEF5amZ4S0dkOWYtYUdWb2lTNnp5SzBsTUh4VEtuM29BWDhQWkprbVpRaTJIRmpTUEZmSTV4U1VmRVItMGZsVnE?oc=5",
+      "fecha": "2026-12-24T19:20:04.000Z",
       "auto": true
     },
     {
@@ -1036,20 +1050,6 @@
       "medio": "ELHERALDO.CO",
       "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUDRVeFlDc2FrQ014dUFodFBuSnFQMHo4b250SlZMd1lLeXRfQTFmRnBsZktKZG9VWDBHdHR3MG9zaTZUSmwwSXVOWmJOUnhxV0gyVGxibXdBQ2RKYzB5RFpyMDJ6WVlOLUxyU3JyaVVTUmVSQnJ4WnhlRDZNNXRkRjdZVnk5NmJTWTBsVzlTZUxFaW1ZZjdqMnp0WnJFRVk3MTVSc3JJZE1FdmUxNzRieDBPeUwtbUtwOVYxRkwxQld0aFFOUktidXBuT1FxVl9ZV21KZWVaVEE2OUs4ampkZUFWcUlFNnFvanJxMDRnMG42UllROUNMRg?oc=5",
       "fecha": "2026-12-13T22:04:25.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Universidad de Córdoba, bajo vigilancia especial: el presidente destaca la medida",
-      "medio": "Minuto30",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSWNRek16Vjc0WWR5NTc4M0NlX3FhNFpDa19DblV2RFJNVnRNZEpiUk5ZRkczdENpczdXVGFxZ2p2cVhUdFFNaFpGMTVqZFFEUUxSTVhzejl4TmhwenRLbEdRellpY25sSUtIbFF1SUhTNnJMclNLeWpOdm0yNWlBVTdhQkpPUHM2RVQ2Zmo4VFlnY3kwczN0OU9xMHZyZU9HOThZTXk5Uy10SGVNeGdNNEtn?oc=5",
-      "fecha": "2026-12-13T21:52:17.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Businú inicia operaciones: conozca los horarios, recorridos y cómo obtener el pase",
-      "medio": "río noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVW84Z2pDallNNjg0ZEdVM0c0aDBXQWpfemRXM0p5dlROY281ZW1NLTY4bVIzcHdLcDlteC1rRlQwY0didFFuM0RKSUNmdHE1cjVJQ3hBejktYUlJYndJM1ptZ2Q0RVM1NTZrZlVnT2drZTBzQ3JaTlc5cFk4ZHVPeF9oOVdqeUpsMURwcndmZ1prYTQ0U0RRek5OaG9iWVdhcGx0RUE0ZjRjX0lq0gGsAUFVX3lxTFBVbzhnakNqWU02ODRkR1UzRzRoMFdBal96ZFczSnl2VE5jbzVlbU0tNjhtUjNwd0twOW14LWtGVDBjR2J0UW4zREpJQ2Z0cTVyNUlDeEF6OS1hSUlid0kzWm1nZDRFUzU1NmtmVWdPZ2tlMHNDclpOVzlwWThkdU94X2g5V2p5SmwxRHByd2ZnWmthNDRTRFF6Tk5ob2JZV2FwbHRFQTRmNGNfSWo?oc=5",
-      "fecha": "2026-12-13T20:44:03.000Z",
       "auto": true
     }
   ]
