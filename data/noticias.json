@@ -1,7 +1,28 @@
 {
-  "revisado": "2026-12-30T16:30:16.498Z",
-  "actualizado": "2026-12-30T16:30:16.498Z",
+  "revisado": "2026-12-30T22:26:00.683Z",
+  "actualizado": "2026-12-30T22:26:00.683Z",
   "noticias": [
+    {
+      "titulo": "La alcaldía de Montería intensifica las jornadas de prevención del uso de pólvora para fin de año",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcE9iR1UyNUFyNTQ5MEdfM2tGWUprWHU2TWFoMGRSdkI0bnU4Wl9GamIzS0JQbFlaZGY3Mm1WNmFtRHVuM08zcXp4WkRWMlZEYnc5RDNsZFJoeE5PVWdhUlBEYWM4SHZJRjJlZERHZGFsVmZ1VkdzZ253N2k2VzFjMXlxdU5DX3RYNl83YXMtOHQ0Mm5CSjdPMmJtd3cwVFRsQ0tvSURDWThpekc4aVU5Zm1FbktROWJEcTlFMlF1YnBNUkt6clV5c2FybXd2SWFIU1N1Nk9YUzhGMmfSAfYBQVVfeXFMTUNtdXVQUjVJamRSck1BZlJJTXNnc2VKZDU0dTl5Mmd6ZXAzd05qYVZQZWtreWZXbEFaZU1LT256TTgtaUN1REhVdWhaeF9kanI4VEhnd0g5anliYjdWcWhQd29PNjk2aTVWZjVNcXZtWm1GZ3lKMEVRcHZQOVF3akpyVXM5VElGUWtaWFNVR0kzSjdEWW41LVNLaGl4LXBLVVcyVlVjb3BzVktyenhkS3BrQzd4RTRGRHRNTTRwSkNoblVObS03NGY5b1V4eXlGbmV5TDVtZFNXdHNWMW5xb2Z3RjNGSDVNd2VtbTU0WW1TR1B4V213?oc=5",
+      "fecha": "2026-12-30T20:55:10.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Domiciliarios podrán circular en moto durante la restricción de fin de año en Montería, pero sin acompañante",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0ZMVV9IMU9oempzeS0weEtnTWt4d1JLRk1pZUMwSkdVblJRa29DVFNIcjBCWmVJWC1aSWNvV083MDhqVWp2Um5JUVluVG50MnpBaG5tcnh4VzhaX1ZScXJ1YUlVdmtiOW9JUlc5SDY5b1R6R25jdy1rNkZoTjlKRFkzOEhUQ3M2cm1WR3J6bGYwb2dBTmUxMnc4aFc4SXduSzR5YWpaQVpzU2lHNS1JVHJrdjNjeDRVaE1CaTdUM2JaOUhxR0E?oc=5",
+      "fecha": "2026-12-30T16:37:19.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Estamos transitando la fase crítica del fenómeno de El Niño”: autoridades en Córdoba",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPXzNFWnctQ0xsN2lMTDR5Zkh6aXNXeHc1aXlDMHRrOWpWaWNibktOdUsxZF9hREZCdDhDM3dmTlo2djN5dTZ0NXdZSmhzVVo4dl8zZG8ydlMwUHF3c2ZNU2JHdVdoRG96QUxncm1rQ1VhRUF3aGFsaFV1S0FnM2dMeWJCamZJU1NEOEl1S0NRZDFKdnUwUlYzMnBXVmhQVzZmdGQ0SlhQcWZCcDk4WlBQekhxamZwZ1VB0gHMAUFVX3lxTE5sbkszM0dIMmgyRHJURTFBMmttU3V6c2VvdlNhX0Y4WnRVaVhsZnlRbTJZSDVBYld2cUI5RnpzLWFlaVUzZXdGbDA0dVg1NUdGeWRtYmVHcjRUYnJUME5aRXFQazJZd2VPQ3BKSUkyR0pWZElkRkU4ZG1Kcm9kSlpTZGZvTnh1Q0FhQVAyampibWVSUXk1UFUtdHBfQUZfU3pqaG11MjVkM2dqRVhuNXQwRVRQUlAwV3hzcG5pSXJhUHlrQlZndU96RXJJNg?oc=5",
+      "fecha": "2026-12-30T16:17:45.000Z",
+      "auto": true
+    },
     {
       "titulo": "Montería llega a 77 muertos en siniestros viales en 2026: el 94 % eran motociclistas",
       "medio": "LA RAZÓN.CO",
@@ -1029,27 +1050,6 @@
       "medio": "Policía Nacional de Colombia",
       "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3JlN1FSSGVMN1hqSnB4ZnVYaDZtbGQwMkdPY0VnTUlVcnJNc3g3dWdic2FKRXFoMjZEMmktMGxHYTRTV3Y0Um8wSERaRXBrMElycjFlQS1pNTR6Mjh0bjFrYlFPSW9LcEtDQWtqdHFoX19DMDNmbUlFUzdQYUZVY182bk1EYVpNVkV2cWdybmkwR3ZSVmpaVHd2T0dKaUhKb3pzc3FyOGkxd1Y1UC1LVG5tSDdoc3dNZE5sVzRRRzY?oc=5",
       "fecha": "2026-12-16T15:15:40.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería le apuesta a la energía solar con la formación de jóvenes en transición energética",
-      "medio": "Chica Noticias",
-      "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ib2FMLWdMUlNtYlkxYktyZzF1YmluMEZPdGIwV1lFLXRtN2JmdXFTR1RSN1hMTVNNSVhZZ1pjeS1iSDVSSGJXNnFIYzNuR1B3S25DR3AwT3YyNUR2NFRIOTFxZDBnR25HZlBLeEJ4NTNQeTRfUzJqa3g5Ymk?oc=5",
-      "fecha": "2026-12-16T15:00:45.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Policía Nacional fortalece la seguridad en Montería para el desarrollo de la agenda presidencial",
-      "medio": "Policía Nacional de Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlMyeWkzRDNid28zbTdnbGdENDhGMUZTNG9IdEpzcHZtTUFPbkJlUDEyTVVxNzBjbU5jaEc2MmpvX1lLNlhNRXIxcVEwbDhRLURHWlFpYTlGdFFOaHIwQnhPamtCVWtVc0F5a2xSNlZ5VDFsdjBHU0hDUWZJTXo1MXNJTHdFVHJKWlNCdEx4VmhBWnZlWHhLdktDOUxPel9BcjQ5Tm52LWZ1eUJZRk11bGdfcTNULUFuelh3?oc=5",
-      "fecha": "2026-12-16T14:55:22.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "El alcalde, la gestora social y los 92 estudiantes destacados de Montería recibieron la bendición del papa León XIV",
-      "medio": "ELHERALDO.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdW02S3hlcVo1eHJPYkhrN195clRNcmEwRnRET0dVOW40Tm1TSlE4alZUUktybXFmbG1HLXN5QkhGeUJ0YTNVVGhwWEprVWZ4QjZxM1JFdWgxc2dqd3hDb1dBa1FrY3RrNGJXQ3hYZzNVczd3VHFiaGQ3dkpBcTRYTDFQM0tNUXdnbjh4Wll0bDhGZEpsSkhfS0lvZmVfRk9Sd2x1Vk4ycnVtRFpRUWtzaFdYUjNTTkJvczBaVHZzYW9wbFl1TmJ6anVkSHZMcHRET0ZPamQzVE1wS0kxWVRnaHVPQkNCRXNSRUI5ZnBMTGVOQdIBjAJBVV95cUxPZmczb1oxUjVBTU10ZFZYa3VMWlBQalhzQXNpX2p6M2tWMGFPbzRGQ1FjMkpESUM0RWlzSjNleGIwbDg1Mm5hM1N6bEJmOEI0YVI5YjU2UG9RV2R2Qm9XQ1pSOWNrdmsxN0o4dVhILThVdXA4QW5oLWV0b2hBRWRpOVRWRm91bGZlejJ0R1R5LUQtRGFXVWdENE9nVTFZX1N6WHM3ekwxTW84UzhwR3ZEdndHMVVRRklsSFNmSjRZNjBUbVduZ2s3Sjk1S25nVzdCWGZaOEJxYWp1SUQtRFlBSTRxLXBZalo2MUV2dzIySm02YTFtXzlCUDRxTkMtLU9XejhrWHAtYndNdjRX?oc=5",
-      "fecha": "2026-12-16T14:34:34.000Z",
       "auto": true
     }
   ]
