@@ -1,7 +1,42 @@
 {
-  "revisado": "2026-12-31T03:01:27.319Z",
-  "actualizado": "2026-12-31T03:01:27.319Z",
+  "revisado": "2026-12-31T18:37:36.985Z",
+  "actualizado": "2026-12-31T18:37:36.985Z",
   "noticias": [
+    {
+      "titulo": "Montería cierra 2026 con importantes avances en infraestructura y transformación urbana - GS NOTICIAS.COM",
+      "medio": "Howl.Link",
+      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxbmYzOHpaQ2F4U3dXODNZeTRsVTMxcTVlMTRTXzR0cjlhY1pXZEY5OWUwcTVZYVRfTUlj?oc=5",
+      "fecha": "2026-12-31T16:05:04.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Impactos de El Niño en Córdoba: cuatro municipios declararon calamidad pública por falta de agua",
+      "medio": "Caracol Radio",
+      "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdVdwQ1dWZVoxZGVBOUVpbFZTazZiZDJQWHc5RmNUQ1pCakRCYklPSGFaYjVzQklCdnViTm1EempLNGdWem4ydy1wVlR0d0Nlb1Y3V3Raa0Z5alhGQk52bWxCN3ZZVGlkS2tpSTFLc291MXAzLXVZdVFJc3JWVnFkYnJueGdNa3UzUDlrelJRdVhNQ1lnNVhCR0FZSnlBekdsNnVpNDJfUW9mNmh5cGx3SzFZUlN2TVBMdGpzMnVyck82clRCT1FBY3Vn0gHeAUFVX3lxTE9JQnJjTXFFbmVCSXlSc3RVdW1QQ01uVkExX2piUERsaGRlOGRlRWE0eUQwcm5ndDFqR2RfSy1GZXBuT0VsZThMSWxYM2UzQm4zZmEwYV9ZM3ZrOFNlamZqYkVCOTZPbFFWSGJzZVkyVXV1NGozYzZobW5hY2hKQzUtQktUQWh3bk4wa2YxTXlnTjdhVldnamtZSHRxc29BQjNoekl6ZDdwbUlnaFQyZDVVcnlyUHJDUFZIdU5Sd3FtcGFBUXgyMlY0b1ZlZjVrMkFGU1R3WkQwM180UTlIUQ?oc=5",
+      "fecha": "2026-12-31T15:24:32.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "“Montería tiene un corazón enorme”: alcalde Hugo Kerguelén despide un 2026 marcado por las inundaciones de febrero",
+      "medio": "LA RAZÓN.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSGw2a1NQa01LSlJMTld2RTJNb25Wdkp2bXdYVXFydlR6RVB3TFd3NzNoY2NSem5COG04REd3NTdnUTYtQkhCcVluck91cUxmZWN2bU5KbTJNNUJUb1hGQTRkYTNfWVJxR0g5XzJJVWFKWC1yUXBrUUVCa2dnVVNkbkdaQ0cxeDlocTc3cDNrZGZEN0VWWG0tTnJzZDMyYTJOUDMzMlg4eHpaX2lqTXhEdkNIZWZxMDE1dG42T1Fvci1fZGZNZVAweU0zQQ?oc=5",
+      "fecha": "2026-12-31T13:52:49.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "Declaraciones de la ministra de Trabajo, Natalia López, sobre cajas de compensación desatan suspicacias y lecturas de fractura política en Montería",
+      "medio": "Diario La Libertad",
+      "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPY3JBM0hRTFV3TmxDUE9MZjhDRmdUaEtVQWVuMW81X3YyYTkyZDk2RlVvN0VlRUFDVjlybTdYZ0tMNmNqUnl6YnVkcVNacFNNVUNqak1RdUFZU1dyeWlycXBkSTYwNlBUZ05TVHdDR1dHVEdtZTRxcndpelptWm91Z3pCLXdXb096QndkbUNGYmdHX1YwWHdHb29xNnk4MXB0UVdOQkxXdF9NN29BNnZtQWJ4Wk9xem1rQXpLOUlfV0FRdnBKQURCdXdoT3diSm9JYzBaV25Oa2F6aDU3a18zd0JDZ1poZ3Z4X0dldEZhM0hCYm1yRVA1dnJiUkNpZmh1Zk9DdzluS3VCVGlfdXNiRTRvX1U?oc=5",
+      "fecha": "2026-12-31T12:42:06.000Z",
+      "auto": true
+    },
+    {
+      "titulo": "En controles preventivos la Policía halló seis kilos de pólvora negra en Montería",
+      "medio": "ELHERALDO.CO",
+      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2gtRFdGSWhzSXJqVklZV0JFZ1dSa255Q3FpSEdqZFAxMDU2YlZWeWZQUnlYbTZOVWVyNWlDU3Bha0o2Z1BZc283Si1xSWs2TVdBcHMyaFBySGplT0N3OEFZZUNXUmo2NXRtWXFyV05uVTFJNlVjMnV0TXh4cnBCelRObzVaRGxjbVRYaFdVckZDV0pQM2xCR01FckRha2ZCNUZicnVwQmdSbmN5N3JmLTB6eTBtekFLQ19lbEduQi1WWVR6UEHSAeABQVVfeXFMT1RpOEl4NDZmRTE3ZF9KblJhYXlnSmJvLWlNaVFTYURvbHRTSjZUZ0JTa282MVVVdEZzTU5RTC13eno0R3AtYnFkSFNpVjFTTGVqa0ViZDRkeElyMUs5VUhzeTQxSUs0OXVNMHR0WHJPS3Fha3lQTlFTSVZpVmw4MzRHVm00YkxtUDgtVW1KMzBfX1c2MHdLRDhKM2l3MHd1VGpFQ3BEc0dHS2dzYzdaYk8zTUNZdjNSckh5R2VGc1YwZmhidUF1RmxKV1NvS29QeDF6WnJ3MzhDaW1HZndXdFo?oc=5",
+      "fecha": "2026-12-30T22:46:09.000Z",
+      "auto": true
+    },
     {
       "titulo": "La alcaldía de Montería intensifica las jornadas de prevención del uso de pólvora para fin de año",
       "medio": "ELHERALDO.CO",
@@ -1015,41 +1050,6 @@
       "medio": "LA RAZÓN.CO",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa1dPOEhMRVREUXU1QlNrS0dzQ09ZZGZLSGd6eDkyOEZpNmZ1eW03cFEzbGRKak5mdkJ5d3RRNEF4Q2laSlV1anlLY29pUVVqVFFLbnBuMWlwSVdsemlOZ0o0eDcyMHM0YkcxNnpvVnVlcklKanpscEswWlM5am13UW1FanZCZU9aV1BFbUo2bDRtOXhlZ0pfYXNtRVR6SjJobDY2TkM2SmdPTllwY2hzZw?oc=5",
       "fecha": "2026-12-16T15:53:43.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Montería implementa restricciones de movilidad y seguridad por visita del presidente Abelardo De la Espriella",
-      "medio": "Diario del Norte",
-      "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSXg5LXN0eGhqMDRlY1pZNkNZc0JGeG1LWVhjZlJPYk13cnBKUTlTRmY2NWh2RGw0OWRuZ1BJRXZTV3N4Z3FwYkR6cnhia0dZNVZpYjBXSndqOEdaX0V2RlFnOFNoUmJOYXJuNWxJcUpyUE9CSGF3UGYwS08yeExtbzU5cGRGOWl6N3pIUTBaYk5EQlpVdC1GeDNMbHFJR2dmV3Vtc2NZZVJMalVoZzYxbmdsZDJwU0otZkp6YWhjOUxKUVlzS1lWQXcwZl93MkswclNvbTNiU21fMGly?oc=5",
-      "fecha": "2026-12-16T15:53:16.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Alcaldía de Montería busca recuperar más de 115.000 millones de pesos con embargos a deudores de impuestos",
-      "medio": "LA RAZÓN.CO",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb0d5bnN6UlZMTjVxbGs0QUlwWVI4eWRqZ0NReUdwWHFmd2M2S3YwOXZ0VnJETzI0Z2JlVFNFaUQtc19qcEE0NzhESWxaTzhtX2FyMGNZZmFwVmk3T2FFQ2t1TnNzODN3eHZlbkxSSm5ESkdPQjVsTHJSSEctOGxKU08yaktpOEY0akllZzlfYnQ2TjFrakNnMzh2QzFXSmZEYXUtNTV0Zk1FZ1hMdFU5SFhRRFp2aHZwby1PMnpjUWU2bGFa?oc=5",
-      "fecha": "2026-12-16T15:47:10.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Policía Nacional lleva alegría y esperanza a familias campesinas de Montería durante la Navidad",
-      "medio": "Policía Nacional de Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEZINkRTRWVMUWZqcHlqdUxEaTlVSnRBR2JxenZJa280NG93UkxwQTR4R3pTUm9kdV9UMF8zM0VvSjI4N0xtRVRUTGV2bGJGdThsdWtGbExDWHFOTE5jOVNrNnczeGliTXFOWDk4U2kycUxsYXpzTmpmVzF6NGUwNlpQZmhaWmNZT3haVHRyd3NPci1wWjlZZGlsZXEzRUd6d0xESk1DcndoMXpoMW83aDJxaWNpdzRzbHY5Tg?oc=5",
-      "fecha": "2026-12-16T15:25:43.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Policía Nacional incauta cinco celulares en Montería y refuerza los controles contra el comercio irregular",
-      "medio": "Policía Nacional de Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeVVCNmU2WVZBRkJQVk1PNGJBRktYVDJwN1dPRGQtbVV2VEhsQWhOM1oyLVhvTFpDckJ6eF84ZEp6dExTVXB0YTV0R3I5MzU1UEMwd25EYmNCUUYyQkJpOVplMmNVUXhGQ2VjMWZkM0dKcnUzblNLc1RzUHRqUTBoZEx6cXE1RS14WUpiZ0l0TEdYd3dHY1l3Q1RLLTNHR1lRR1lpQlpZQjBkN2x6SG1VeU8yN080dDI3QUV2Q05ZOUJNdmNp?oc=5",
-      "fecha": "2026-12-16T15:19:20.000Z",
-      "auto": true
-    },
-    {
-      "titulo": "Policía Nacional promueve celebraciones responsables y seguras durante la Navidad en Montería",
-      "medio": "Policía Nacional de Colombia",
-      "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3JlN1FSSGVMN1hqSnB4ZnVYaDZtbGQwMkdPY0VnTUlVcnJNc3g3dWdic2FKRXFoMjZEMmktMGxHYTRTV3Y0Um8wSERaRXBrMElycjFlQS1pNTR6Mjh0bjFrYlFPSW9LcEtDQWtqdHFoX19DMDNmbUlFUzdQYUZVY182bk1EYVpNVkV2cWdybmkwR3ZSVmpaVHd2T0dKaUhKb3pzc3FyOGkxd1Y1UC1LVG5tSDdoc3dNZE5sVzRRRzY?oc=5",
-      "fecha": "2026-12-16T15:15:40.000Z",
       "auto": true
     }
   ]
